@@ -1,0 +1,173 @@
+{
+  "sentences": [
+    {
+      "id": 1,
+      "english": "who is [position] [person]",
+      "japanese": "[position][person]はだれですか",
+      "tags": [
+        "position",
+        "person",
+        "question"
+      ],
+      "placeholders": [
+        "position",
+        "person"
+      ]
+    },
+    {
+      "id": 2,
+      "english": "how much is the [object]",
+      "japanese": "[object]はいくらですか",
+      "tags": [
+        "object",
+        "price"
+      ],
+      "placeholders": [
+        "object"
+      ]
+    },
+    {
+      "id": 3,
+      "english": "the [object] is [colour] isnt it",
+      "japanese": "[object]は[colour]ですね",
+      "tags": [
+        "object",
+        "colour"
+      ],
+      "placeholders": [
+        "object",
+        "colour"
+      ]
+    },
+    {
+      "id": 4,
+      "english": "it is [number] dollars and [number] [number] cents",
+      "japanese": "[number]ひゃく[number]じゅう[number]えんです",
+      "tags": [
+        "money"
+      ],
+      "placeholders": [
+        "number"
+      ]
+    },
+    {
+      "id": 5,
+      "english": "it is [number] and [number] dollars",
+      "japanese": "[number]せん[number]ひゃくえんです",
+      "tags": [
+        "money"
+      ],
+      "placeholders": [
+        "number"
+      ]
+    },
+    {
+      "id": 6,
+      "english": "it is [number] and [number] dollars",
+      "japanese": "[number]せん[number]ひゃくえんです",
+      "tags": [
+        "money"
+      ],
+      "placeholders": [
+        "number"
+      ]
+    },
+    {
+      "id": 7,
+      "english": "it is [number] hundred and [number] [number] dollars",
+      "japanese": "[number]まん[number]せん[number]ひゃくえんです",
+      "tags": [
+        "money"
+      ],
+      "placeholders": [
+        "number"
+      ]
+    },
+    {
+      "id": 8,
+      "english": "what do you call [object] in (japanese)?",
+      "japanese": "[object]はに(えいご)で なにといいますか ",
+      "tags": [
+        "clarify",
+        "object"
+      ],
+      "placeholders": [
+        "object"
+      ]
+    },
+    {
+      "id": 9,
+      "english": "I want [food]",
+      "japanese": "わたしは[food]がほしい",
+      "tags": [
+        "want",
+        "food"
+      ],
+      "placeholders": [
+        "food"
+      ]
+    },
+    {
+      "id": 10,
+      "english": "I want to eat [food]",
+      "japanese": "わたしは[food]をたべたい",
+      "tags": [
+        "want",
+        "food"
+      ],
+      "placeholders": [
+        "food"
+      ]
+    },
+    {
+      "id": 11,
+      "english": "I want to drink [drink]",
+      "japanese": "わたしは[drink]がのみたい",
+      "tags": [
+        "want",
+        "drink"
+      ],
+      "placeholders": [
+        "drink"
+      ]
+    },
+    {
+      "id": 12,
+      "english": "I need to [noun_verb]",
+      "japanese": "[noun_verb]がひつようです",
+      "tags": [
+        "need"
+      ],
+      "placeholders": [
+        "noun_verb"
+      ]
+    },
+    {
+      "id": 13,
+      "english": "I need to [noun_verb] to/at the [place]",
+      "japanese": "わたしは[place]で[noun_verb]するひつようがあります",
+      "tags": [
+        "need",
+        "place"
+      ],
+      "placeholders": [
+        "noun_verb",
+        "place"
+      ]
+    },
+    {
+      "id": 14,
+      "english": "Can I use [position] [object]?",
+      "japanese": "[position][object]がつかえますか",
+      "tags": [
+        "use",
+        "question"
+      ],
+      "placeholders": [
+        "position",
+        "object"
+      ]
+    }
+  ],
+  "totalSentences": 14
+}

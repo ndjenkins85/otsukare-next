@@ -31,18 +31,36 @@ export default function Header() {
           </span>
         </Link>
 
-        <div className="flex items-center gap-6">
+        <div className="flex items-center gap-4 md:gap-6">
           <Link 
             href="/kana/hiragana" 
-            className="text-gray-600 dark:text-gray-300 hover:text-cherry-pink dark:hover:text-cherry-pink transition-colors font-medium"
+            className="text-gray-600 dark:text-gray-300 hover:text-cherry-pink dark:hover:text-cherry-pink transition-colors font-medium text-sm md:text-base"
           >
             Hiragana
           </Link>
           <Link 
             href="/kana/katakana" 
-            className="text-gray-600 dark:text-gray-300 hover:text-zen-blue dark:hover:text-zen-blue transition-colors font-medium"
+            className="text-gray-600 dark:text-gray-300 hover:text-zen-blue dark:hover:text-zen-blue transition-colors font-medium text-sm md:text-base"
           >
             Katakana
+          </Link>
+          <Link 
+            href="/vocabulary" 
+            className="text-gray-600 dark:text-gray-300 hover:text-cherry-pink dark:hover:text-cherry-pink transition-colors font-medium text-sm md:text-base"
+          >
+            Vocabulary
+          </Link>
+          <Link 
+            href="/sentences" 
+            className="text-gray-600 dark:text-gray-300 hover:text-zen-blue dark:hover:text-zen-blue transition-colors font-medium text-sm md:text-base"
+          >
+            Sentences
+          </Link>
+          <Link 
+            href="/progress" 
+            className="text-gray-600 dark:text-gray-300 hover:text-purple-500 dark:hover:text-purple-400 transition-colors font-medium text-sm md:text-base"
+          >
+            Progress
           </Link>
           
           <button

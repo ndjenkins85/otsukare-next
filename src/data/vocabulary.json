@@ -1,0 +1,6091 @@
+{
+  "modules": {
+    "Activity 1": {
+      "name": "Activity 1",
+      "lessons": {
+        "1": [
+          {
+            "id": 165,
+            "english": "buy",
+            "kana": "かいます",
+            "kanji": null,
+            "romanji": "kaimasu",
+            "tags": [
+              "verb"
+            ],
+            "module": "Activity 1",
+            "lesson": 1
+          },
+          {
+            "id": 166,
+            "english": "time",
+            "kana": "じかん",
+            "kanji": "時間",
+            "romanji": "jikan",
+            "tags": [
+              "time"
+            ],
+            "module": "Activity 1",
+            "lesson": 1
+          },
+          {
+            "id": 167,
+            "english": "come",
+            "kana": "きます",
+            "kanji": "来ます",
+            "romanji": "kimasu",
+            "tags": [
+              "verb"
+            ],
+            "module": "Activity 1",
+            "lesson": 1
+          },
+          {
+            "id": 168,
+            "english": "work",
+            "kana": "たらきます",
+            "kanji": null,
+            "romanji": "tarakimasu",
+            "tags": [
+              "verb"
+            ],
+            "module": "Activity 1",
+            "lesson": 1
+          },
+          {
+            "id": 169,
+            "english": "when",
+            "kana": "いつ",
+            "kanji": null,
+            "romanji": "itsu",
+            "tags": [
+              "question"
+            ],
+            "module": "Activity 1",
+            "lesson": 1
+          }
+        ],
+        "2": [
+          {
+            "id": 170,
+            "english": "to work",
+            "kana": "しごと",
+            "kanji": null,
+            "romanji": "shigoto",
+            "tags": [
+              "noun_verb"
+            ],
+            "module": "Activity 1",
+            "lesson": 2
+          },
+          {
+            "id": 171,
+            "english": "party",
+            "kana": "パーティー",
+            "kanji": null,
+            "romanji": "pate",
+            "tags": [
+              "noun_verb"
+            ],
+            "module": "Activity 1",
+            "lesson": 2
+          },
+          {
+            "id": 172,
+            "english": "study",
+            "kana": "べんきょう",
+            "kanji": null,
+            "romanji": "benkyou",
+            "tags": [
+              "noun_verb"
+            ],
+            "module": "Activity 1",
+            "lesson": 2
+          },
+          {
+            "id": 173,
+            "english": "do",
+            "kana": "します",
+            "kanji": null,
+            "romanji": "shimasu",
+            "tags": [
+              "noun_verb"
+            ],
+            "module": "Activity 1",
+            "lesson": 2
+          },
+          {
+            "id": 174,
+            "english": "not do",
+            "kana": "しません",
+            "kanji": null,
+            "romanji": "shimasen",
+            "tags": [
+              "noun_verb"
+            ],
+            "module": "Activity 1",
+            "lesson": 2
+          }
+        ],
+        "3": [
+          {
+            "id": 175,
+            "english": "tomorrow",
+            "kana": "あした",
+            "kanji": null,
+            "romanji": "ashita",
+            "tags": [
+              "time"
+            ],
+            "module": "Activity 1",
+            "lesson": 3
+          },
+          {
+            "id": 176,
+            "english": "day after tomorrow",
+            "kana": "あさって",
+            "kanji": null,
+            "romanji": "asatte",
+            "tags": [
+              "time"
+            ],
+            "module": "Activity 1",
+            "lesson": 3
+          }
+        ],
+        "4": [
+          {
+            "id": 177,
+            "english": "busy",
+            "kana": "いそがしい",
+            "kanji": null,
+            "romanji": "isogashii",
+            "tags": [
+              "time"
+            ],
+            "module": "Activity 1",
+            "lesson": 4
+          },
+          {
+            "id": 178,
+            "english": "friend",
+            "kana": "ともだち",
+            "kanji": "友だち",
+            "romanji": "tomodachi",
+            "tags": [
+              "family"
+            ],
+            "module": "Activity 1",
+            "lesson": 4
+          },
+          {
+            "id": 179,
+            "english": "Monday",
+            "kana": "げつようび",
+            "kanji": "月曜日",
+            "romanji": "getsuyoubi",
+            "tags": [
+              "time"
+            ],
+            "module": "Activity 1",
+            "lesson": 4
+          },
+          {
+            "id": 180,
+            "english": "Tuesday",
+            "kana": "かようび",
+            "kanji": "火曜日",
+            "romanji": "kayoubi",
+            "tags": [
+              "time"
+            ],
+            "module": "Activity 1",
+            "lesson": 4
+          },
+          {
+            "id": 181,
+            "english": "Wednesday",
+            "kana": "すいようび",
+            "kanji": "水曜日",
+            "romanji": "suiyoubi",
+            "tags": [
+              "time"
+            ],
+            "module": "Activity 1",
+            "lesson": 4
+          },
+          {
+            "id": 182,
+            "english": "Thursday",
+            "kana": "もくようび",
+            "kanji": "木曜部",
+            "romanji": "mokuyoubi",
+            "tags": [
+              "time"
+            ],
+            "module": "Activity 1",
+            "lesson": 4
+          },
+          {
+            "id": 183,
+            "english": "Friday",
+            "kana": "きにょうび",
+            "kanji": "来曜日",
+            "romanji": "kinyoubi",
+            "tags": [
+              "time"
+            ],
+            "module": "Activity 1",
+            "lesson": 4
+          },
+          {
+            "id": 184,
+            "english": "Saturday",
+            "kana": "どようび",
+            "kanji": "土曜日",
+            "romanji": "doyoubi",
+            "tags": [
+              "time"
+            ],
+            "module": "Activity 1",
+            "lesson": 4
+          },
+          {
+            "id": 185,
+            "english": "Sunday",
+            "kana": "にちようび",
+            "kanji": "日曜日",
+            "romanji": "nichiyoubi",
+            "tags": [
+              "time"
+            ],
+            "module": "Activity 1",
+            "lesson": 4
+          }
+        ],
+        "6": [
+          {
+            "id": 186,
+            "english": "weekend",
+            "kana": "しゅうまつ",
+            "kanji": "週まつ",
+            "romanji": "shuumatsu",
+            "tags": [
+              "time"
+            ],
+            "module": "Activity 1",
+            "lesson": 6
+          },
+          {
+            "id": 187,
+            "english": "came",
+            "kana": "きました",
+            "kanji": "来ました",
+            "romanji": "kimashita",
+            "tags": [
+              "verb_past"
+            ],
+            "module": "Activity 1",
+            "lesson": 6
+          },
+          {
+            "id": 188,
+            "english": "weekdays",
+            "kana": "へいじつ",
+            "kanji": null,
+            "romanji": "heijitsu",
+            "tags": [
+              "time"
+            ],
+            "module": "Activity 1",
+            "lesson": 6
+          },
+          {
+            "id": 189,
+            "english": "until",
+            "kana": "から",
+            "kanji": null,
+            "romanji": "kara",
+            "tags": [
+              "time"
+            ],
+            "module": "Activity 1",
+            "lesson": 6
+          }
+        ]
+      },
+      "totalWords": 25
+    },
+    "Family": {
+      "name": "Family",
+      "lessons": {
+        "2": [
+          {
+            "id": 124,
+            "english": "his",
+            "kana": "かれ",
+            "kanji": null,
+            "romanji": "kare",
+            "tags": [
+              "person"
+            ],
+            "module": "Family",
+            "lesson": 2
+          },
+          {
+            "id": 125,
+            "english": "older brother",
+            "kana": "おにいさん",
+            "kanji": null,
+            "romanji": "oniisan",
+            "tags": [
+              "person"
+            ],
+            "module": "Family",
+            "lesson": 2
+          },
+          {
+            "id": 126,
+            "english": "her",
+            "kana": "かのじょ",
+            "kanji": null,
+            "romanji": "kanojo",
+            "tags": [
+              "person"
+            ],
+            "module": "Family",
+            "lesson": 2
+          },
+          {
+            "id": 127,
+            "english": "younger sister",
+            "kana": "いもうと",
+            "kanji": null,
+            "romanji": "imouto",
+            "tags": [
+              "person"
+            ],
+            "module": "Family",
+            "lesson": 2
+          },
+          {
+            "id": 128,
+            "english": "younger brother",
+            "kana": "おとうと",
+            "kanji": null,
+            "romanji": "otouto",
+            "tags": [
+              "person"
+            ],
+            "module": "Family",
+            "lesson": 2
+          },
+          {
+            "id": 129,
+            "english": "they",
+            "kana": "かれら",
+            "kanji": null,
+            "romanji": "karera",
+            "tags": [
+              "person"
+            ],
+            "module": "Family",
+            "lesson": 2
+          },
+          {
+            "id": 130,
+            "english": "we",
+            "kana": "わたしたち",
+            "kanji": null,
+            "romanji": "watashitachi",
+            "tags": [
+              "person"
+            ],
+            "module": "Family",
+            "lesson": 2
+          },
+          {
+            "id": 131,
+            "english": "sisters",
+            "kana": "しまい",
+            "kanji": null,
+            "romanji": "shimai",
+            "tags": [
+              "person"
+            ],
+            "module": "Family",
+            "lesson": 2
+          },
+          {
+            "id": 132,
+            "english": "siblings",
+            "kana": "きょうだい",
+            "kanji": null,
+            "romanji": "kyoudai",
+            "tags": [
+              "person"
+            ],
+            "module": "Family",
+            "lesson": 2
+          },
+          {
+            "id": 133,
+            "english": "they",
+            "kana": "かのじょたち",
+            "kanji": null,
+            "romanji": "kanojotachi",
+            "tags": [
+              "person"
+            ],
+            "module": "Family",
+            "lesson": 2
+          },
+          {
+            "id": 134,
+            "english": "grader",
+            "kana": "ねんせい",
+            "kanji": "年生",
+            "romanji": "nensei",
+            "tags": [
+              "person_adjective"
+            ],
+            "module": "Family",
+            "lesson": 2
+          }
+        ],
+        "3": [
+          {
+            "id": 135,
+            "english": "father",
+            "kana": "ちち",
+            "kanji": "父",
+            "romanji": "chichi",
+            "tags": [
+              "person"
+            ],
+            "module": "Family",
+            "lesson": 3
+          },
+          {
+            "id": 136,
+            "english": "mother",
+            "kana": "はは",
+            "kanji": "母",
+            "romanji": "haha",
+            "tags": [
+              "person"
+            ],
+            "module": "Family",
+            "lesson": 3
+          },
+          {
+            "id": 137,
+            "english": "children",
+            "kana": "こども",
+            "kanji": "子ども",
+            "romanji": "kodomo",
+            "tags": [
+              "person"
+            ],
+            "module": "Family",
+            "lesson": 3
+          },
+          {
+            "id": 138,
+            "english": "who",
+            "kana": "だれ",
+            "kanji": null,
+            "romanji": "dare",
+            "tags": [
+              "question"
+            ],
+            "module": "Family",
+            "lesson": 3
+          },
+          {
+            "id": 139,
+            "english": "parents",
+            "kana": "りょうしん",
+            "kanji": null,
+            "romanji": "ryoushin",
+            "tags": [
+              "person"
+            ],
+            "module": "Family",
+            "lesson": 3
+          }
+        ],
+        "4": [
+          {
+            "id": 140,
+            "english": "family",
+            "kana": "かぞく",
+            "kanji": null,
+            "romanji": "kazoku",
+            "tags": [
+              "person"
+            ],
+            "module": "Family",
+            "lesson": 4
+          },
+          {
+            "id": 141,
+            "english": "take care",
+            "kana": "いってらっしゃい",
+            "kanji": null,
+            "romanji": "itterasshai",
+            "tags": [
+              "greeting"
+            ],
+            "module": "Family",
+            "lesson": 4
+          },
+          {
+            "id": 142,
+            "english": "im home",
+            "kana": "ただいま",
+            "kanji": null,
+            "romanji": "tadaima",
+            "tags": [
+              "greeting"
+            ],
+            "module": "Family",
+            "lesson": 4
+          },
+          {
+            "id": 143,
+            "english": "im leaving",
+            "kana": "いってきます",
+            "kanji": "行ってきます",
+            "romanji": "ittekimasu",
+            "tags": [
+              "verb"
+            ],
+            "module": "Family",
+            "lesson": 4
+          },
+          {
+            "id": 144,
+            "english": "welcome back",
+            "kana": "おかえりなさい",
+            "kanji": null,
+            "romanji": "okaerinasai",
+            "tags": [
+              "greeting"
+            ],
+            "module": "Family",
+            "lesson": 4
+          }
+        ]
+      },
+      "totalWords": 21
+    },
+    "Food 1": {
+      "name": "Food 1",
+      "lessons": {
+        "1": [
+          {
+            "id": 72,
+            "english": "water",
+            "kana": "みず",
+            "kanji": "水",
+            "romanji": "mizu",
+            "tags": [
+              "drink"
+            ],
+            "module": "Food 1",
+            "lesson": 1
+          },
+          {
+            "id": 73,
+            "english": "that",
+            "kana": "あれ",
+            "kanji": null,
+            "romanji": "are",
+            "tags": [
+              "position"
+            ],
+            "module": "Food 1",
+            "lesson": 1
+          },
+          {
+            "id": 74,
+            "english": "that",
+            "kana": "それ",
+            "kanji": null,
+            "romanji": "sore",
+            "tags": [
+              "position"
+            ],
+            "module": "Food 1",
+            "lesson": 1
+          },
+          {
+            "id": 75,
+            "english": "this",
+            "kana": "これ",
+            "kanji": null,
+            "romanji": "kore",
+            "tags": [
+              "position"
+            ],
+            "module": "Food 1",
+            "lesson": 1
+          },
+          {
+            "id": 76,
+            "english": "please",
+            "kana": "ください",
+            "kanji": null,
+            "romanji": "kudasai",
+            "tags": [
+              "greeting"
+            ],
+            "module": "Food 1",
+            "lesson": 1
+          },
+          {
+            "id": 77,
+            "english": "eat",
+            "kana": "たべ",
+            "kanji": "食べ",
+            "romanji": "tabe",
+            "tags": [
+              "verb_hunger"
+            ],
+            "module": "Food 1",
+            "lesson": 1
+          },
+          {
+            "id": 78,
+            "english": "rice",
+            "kana": "ごはん",
+            "kanji": null,
+            "romanji": "gohan",
+            "tags": [
+              "food"
+            ],
+            "module": "Food 1",
+            "lesson": 1
+          }
+        ],
+        "2": [
+          {
+            "id": 79,
+            "english": "which",
+            "kana": "どれ",
+            "kanji": null,
+            "romanji": "dore",
+            "tags": [
+              "question"
+            ],
+            "module": "Food 1",
+            "lesson": 2
+          }
+        ],
+        "3": [
+          {
+            "id": 80,
+            "english": "fish",
+            "kana": "さかな",
+            "kanji": null,
+            "romanji": "sakana",
+            "tags": [
+              "food"
+            ],
+            "module": "Food 1",
+            "lesson": 3
+          },
+          {
+            "id": 81,
+            "english": "bread",
+            "kana": "パン",
+            "kanji": null,
+            "romanji": "pan",
+            "tags": [
+              "food"
+            ],
+            "module": "Food 1",
+            "lesson": 3
+          },
+          {
+            "id": 82,
+            "english": "meat",
+            "kana": "にく",
+            "kanji": null,
+            "romanji": "niku",
+            "tags": [
+              "food"
+            ],
+            "module": "Food 1",
+            "lesson": 3
+          },
+          {
+            "id": 83,
+            "english": "thank you for the meal",
+            "kana": "ごちそうさまでした",
+            "kanji": null,
+            "romanji": "gochisousamadeshita",
+            "tags": [
+              "greeting"
+            ],
+            "module": "Food 1",
+            "lesson": 3
+          },
+          {
+            "id": 84,
+            "english": "lets eat",
+            "kana": "いただきます",
+            "kanji": null,
+            "romanji": "itadakimasu",
+            "tags": [
+              "greeting"
+            ],
+            "module": "Food 1",
+            "lesson": 3
+          },
+          {
+            "id": 85,
+            "english": "well then",
+            "kana": "じゃあ",
+            "kanji": null,
+            "romanji": "jaa",
+            "tags": [
+              "saying"
+            ],
+            "module": "Food 1",
+            "lesson": 3
+          }
+        ]
+      },
+      "totalWords": 14
+    },
+    "Greetings": {
+      "name": "Greetings",
+      "lessons": {
+        "1": [
+          {
+            "id": 65,
+            "english": "please",
+            "kana": "どうも",
+            "kanji": null,
+            "romanji": "doumo",
+            "tags": [
+              "greeting"
+            ],
+            "module": "Greetings",
+            "lesson": 1
+          },
+          {
+            "id": 66,
+            "english": "sorry",
+            "kana": "ごめんなさい",
+            "kanji": null,
+            "romanji": "gomennasai",
+            "tags": [
+              "greeting"
+            ],
+            "module": "Greetings",
+            "lesson": 1
+          },
+          {
+            "id": 67,
+            "english": "thank you",
+            "kana": "ありがとう",
+            "kanji": null,
+            "romanji": "arigatou",
+            "tags": [
+              "greeting"
+            ],
+            "module": "Greetings",
+            "lesson": 1
+          }
+        ],
+        "2": [
+          {
+            "id": 68,
+            "english": "good night",
+            "kana": "おやすみなさい",
+            "kanji": null,
+            "romanji": "oyasuminasai",
+            "tags": [
+              "greeting"
+            ],
+            "module": "Greetings",
+            "lesson": 2
+          },
+          {
+            "id": 69,
+            "english": "nice to meet you",
+            "kana": "よろしく",
+            "kanji": null,
+            "romanji": "yoroshiku",
+            "tags": [
+              "greeting"
+            ],
+            "module": "Greetings",
+            "lesson": 2
+          },
+          {
+            "id": 70,
+            "english": "sorry",
+            "kana": "すみません",
+            "kanji": null,
+            "romanji": "sumimasen",
+            "tags": [
+              "greeting"
+            ],
+            "module": "Greetings",
+            "lesson": 2
+          },
+          {
+            "id": 71,
+            "english": "please",
+            "kana": "おねがいします",
+            "kanji": null,
+            "romanji": "onegaishimasu",
+            "tags": [
+              "greeting"
+            ],
+            "module": "Greetings",
+            "lesson": 2
+          }
+        ]
+      },
+      "totalWords": 7
+    },
+    "Hirigana 1": {
+      "name": "Hirigana 1",
+      "lessons": {
+        "1": [
+          {
+            "id": 1,
+            "english": "one",
+            "kana": "いち",
+            "kanji": null,
+            "romanji": "ichi",
+            "tags": [
+              "number"
+            ],
+            "module": "Hirigana 1",
+            "lesson": 1
+          },
+          {
+            "id": 2,
+            "english": "two",
+            "kana": "に",
+            "kanji": null,
+            "romanji": "ni",
+            "tags": [
+              "number"
+            ],
+            "module": "Hirigana 1",
+            "lesson": 1
+          }
+        ],
+        "2": [
+          {
+            "id": 3,
+            "english": "three",
+            "kana": "さん",
+            "kanji": null,
+            "romanji": "san",
+            "tags": [
+              "number"
+            ],
+            "module": "Hirigana 1",
+            "lesson": 2
+          },
+          {
+            "id": 4,
+            "english": "four",
+            "kana": "よん",
+            "kanji": "四",
+            "romanji": "yon",
+            "tags": [
+              "number"
+            ],
+            "module": "Hirigana 1",
+            "lesson": 2
+          }
+        ],
+        "3": [
+          {
+            "id": 5,
+            "english": "six",
+            "kana": "ろく",
+            "kanji": null,
+            "romanji": "roku",
+            "tags": [
+              "number"
+            ],
+            "module": "Hirigana 1",
+            "lesson": 3
+          },
+          {
+            "id": 6,
+            "english": "seven",
+            "kana": "なな",
+            "kanji": null,
+            "romanji": "nana",
+            "tags": [
+              "number"
+            ],
+            "module": "Hirigana 1",
+            "lesson": 3
+          }
+        ],
+        "4": [
+          {
+            "id": 7,
+            "english": "good morning",
+            "kana": "おはよう",
+            "kanji": null,
+            "romanji": "ohayou",
+            "tags": [
+              "greeting"
+            ],
+            "module": "Hirigana 1",
+            "lesson": 4
+          },
+          {
+            "id": 8,
+            "english": "yes",
+            "kana": "はい",
+            "kanji": null,
+            "romanji": "hai",
+            "tags": [
+              "basic"
+            ],
+            "module": "Hirigana 1",
+            "lesson": 4
+          }
+        ],
+        "5": [
+          {
+            "id": 9,
+            "english": "red",
+            "kana": "あか",
+            "kanji": null,
+            "romanji": "aka",
+            "tags": [
+              "colour"
+            ],
+            "module": "Hirigana 1",
+            "lesson": 5
+          },
+          {
+            "id": 10,
+            "english": "white",
+            "kana": "しろ",
+            "kanji": null,
+            "romanji": "shiro",
+            "tags": [
+              "colour"
+            ],
+            "module": "Hirigana 1",
+            "lesson": 5
+          },
+          {
+            "id": 11,
+            "english": "blue",
+            "kana": "あお",
+            "kanji": null,
+            "romanji": "ao",
+            "tags": [
+              "colour"
+            ],
+            "module": "Hirigana 1",
+            "lesson": 5
+          }
+        ]
+      },
+      "totalWords": 11
+    },
+    "Hirigana 2": {
+      "name": "Hirigana 2",
+      "lessons": {
+        "1": [
+          {
+            "id": 12,
+            "english": "night",
+            "kana": "よる",
+            "kanji": null,
+            "romanji": "yoru",
+            "tags": [
+              "time"
+            ],
+            "module": "Hirigana 2",
+            "lesson": 1
+          },
+          {
+            "id": 13,
+            "english": "read",
+            "kana": "よむ",
+            "kanji": null,
+            "romanji": "yomu",
+            "tags": [
+              "verb_pleasure"
+            ],
+            "module": "Hirigana 2",
+            "lesson": 1
+          },
+          {
+            "id": 14,
+            "english": "vegetables",
+            "kana": "やさい",
+            "kanji": null,
+            "romanji": "yasai",
+            "tags": [
+              "food"
+            ],
+            "module": "Hirigana 2",
+            "lesson": 1
+          },
+          {
+            "id": 15,
+            "english": "alcohol",
+            "kana": "おさけ",
+            "kanji": null,
+            "romanji": "osake",
+            "tags": [
+              "drink"
+            ],
+            "module": "Hirigana 2",
+            "lesson": 1
+          },
+          {
+            "id": 16,
+            "english": "wear",
+            "kana": "きる",
+            "kanji": null,
+            "romanji": "kiru",
+            "tags": [
+              "verb_energy"
+            ],
+            "module": "Hirigana 2",
+            "lesson": 1
+          },
+          {
+            "id": 17,
+            "english": "drink",
+            "kana": "のむ",
+            "kanji": null,
+            "romanji": "nomu",
+            "tags": [
+              "verb_hunger"
+            ],
+            "module": "Hirigana 2",
+            "lesson": 1
+          }
+        ],
+        "3": [
+          {
+            "id": 18,
+            "english": "like",
+            "kana": "すき",
+            "kanji": null,
+            "romanji": "suki",
+            "tags": [
+              "verb_pleasure"
+            ],
+            "module": "Hirigana 2",
+            "lesson": 3
+          }
+        ],
+        "4": [
+          {
+            "id": 19,
+            "english": "dirty",
+            "kana": "きたない",
+            "kanji": null,
+            "romanji": "kitanai",
+            "tags": [
+              "verb_hygiene"
+            ],
+            "module": "Hirigana 2",
+            "lesson": 4
+          },
+          {
+            "id": 20,
+            "english": "want",
+            "kana": "ほしい",
+            "kanji": null,
+            "romanji": "hoshii",
+            "tags": [
+              "basic"
+            ],
+            "module": "Hirigana 2",
+            "lesson": 4
+          },
+          {
+            "id": 21,
+            "english": "sweet",
+            "kana": "あまい",
+            "kanji": null,
+            "romanji": "amai",
+            "tags": [
+              "adjective"
+            ],
+            "module": "Hirigana 2",
+            "lesson": 4
+          }
+        ],
+        "5": [
+          {
+            "id": 22,
+            "english": "I",
+            "kana": "わたし",
+            "kanji": null,
+            "romanji": "watashi",
+            "tags": [
+              "basic"
+            ],
+            "module": "Hirigana 2",
+            "lesson": 5
+          },
+          {
+            "id": 23,
+            "english": "hello",
+            "kana": "こんにちは",
+            "kanji": null,
+            "romanji": "konnichiha",
+            "tags": [
+              "greeting"
+            ],
+            "module": "Hirigana 2",
+            "lesson": 5
+          },
+          {
+            "id": 24,
+            "english": "goodbye",
+            "kana": "さようなら",
+            "kanji": null,
+            "romanji": "sayounara",
+            "tags": [
+              "greeting"
+            ],
+            "module": "Hirigana 2",
+            "lesson": 5
+          }
+        ]
+      },
+      "totalWords": 13
+    },
+    "Hirigana 3": {
+      "name": "Hirigana 3",
+      "lessons": {
+        "1": [
+          {
+            "id": 25,
+            "english": "cat",
+            "kana": "ねこ",
+            "kanji": null,
+            "romanji": "neko",
+            "tags": [
+              "animal"
+            ],
+            "module": "Hirigana 3",
+            "lesson": 1
+          },
+          {
+            "id": 26,
+            "english": "dog",
+            "kana": "いぬ",
+            "kanji": null,
+            "romanji": "inu",
+            "tags": [
+              "animal"
+            ],
+            "module": "Hirigana 3",
+            "lesson": 1
+          },
+          {
+            "id": 27,
+            "english": "bird",
+            "kana": "とり",
+            "kanji": null,
+            "romanji": "tori",
+            "tags": [
+              "animal"
+            ],
+            "module": "Hirigana 3",
+            "lesson": 1
+          }
+        ],
+        "2": [
+          {
+            "id": 28,
+            "english": "eye",
+            "kana": "め",
+            "kanji": null,
+            "romanji": "me",
+            "tags": [
+              "body"
+            ],
+            "module": "Hirigana 3",
+            "lesson": 2
+          },
+          {
+            "id": 29,
+            "english": "back",
+            "kana": "せなか",
+            "kanji": null,
+            "romanji": "senaka",
+            "tags": [
+              "body"
+            ],
+            "module": "Hirigana 3",
+            "lesson": 2
+          },
+          {
+            "id": 30,
+            "english": "ear",
+            "kana": "みみ",
+            "kanji": null,
+            "romanji": "mimi",
+            "tags": [
+              "body"
+            ],
+            "module": "Hirigana 3",
+            "lesson": 2
+          }
+        ],
+        "3": [
+          {
+            "id": 31,
+            "english": "winter",
+            "kana": "ふゆ",
+            "kanji": null,
+            "romanji": "fuyu",
+            "tags": [
+              "weather"
+            ],
+            "module": "Hirigana 3",
+            "lesson": 3
+          },
+          {
+            "id": 32,
+            "english": "summer",
+            "kana": "なつ",
+            "kanji": null,
+            "romanji": "natsu",
+            "tags": [
+              "weather"
+            ],
+            "module": "Hirigana 3",
+            "lesson": 3
+          }
+        ],
+        "4": [
+          {
+            "id": 33,
+            "english": "cloudy",
+            "kana": "くもり",
+            "kanji": null,
+            "romanji": "kumori",
+            "tags": [
+              "weather"
+            ],
+            "module": "Hirigana 3",
+            "lesson": 4
+          },
+          {
+            "id": 34,
+            "english": "sunny",
+            "kana": "はれ",
+            "kanji": null,
+            "romanji": "hare",
+            "tags": [
+              "weather"
+            ],
+            "module": "Hirigana 3",
+            "lesson": 4
+          },
+          {
+            "id": 35,
+            "english": "daytime",
+            "kana": "ひる",
+            "kanji": null,
+            "romanji": "hiru",
+            "tags": [
+              "weather"
+            ],
+            "module": "Hirigana 3",
+            "lesson": 4
+          },
+          {
+            "id": 36,
+            "english": "house",
+            "kana": "いえ",
+            "kanji": null,
+            "romanji": "ie",
+            "tags": [
+              "domestic"
+            ],
+            "module": "Hirigana 3",
+            "lesson": 4
+          }
+        ],
+        "5": [
+          {
+            "id": 37,
+            "english": "room",
+            "kana": "へや",
+            "kanji": null,
+            "romanji": "heya",
+            "tags": [
+              "domestic"
+            ],
+            "module": "Hirigana 3",
+            "lesson": 5
+          },
+          {
+            "id": 38,
+            "english": "outside",
+            "kana": "そと",
+            "kanji": "外",
+            "romanji": "soto",
+            "tags": [
+              "position"
+            ],
+            "module": "Hirigana 3",
+            "lesson": 5
+          }
+        ]
+      },
+      "totalWords": 14
+    },
+    "Hirigana 4": {
+      "name": "Hirigana 4",
+      "lessons": {
+        "1": [
+          {
+            "id": 39,
+            "english": "bank",
+            "kana": "ぎんこう",
+            "kanji": null,
+            "romanji": "ginkou",
+            "tags": [
+              "place"
+            ],
+            "module": "Hirigana 4",
+            "lesson": 1
+          }
+        ],
+        "2": [
+          {
+            "id": 40,
+            "english": "wind",
+            "kana": "かぜ",
+            "kanji": null,
+            "romanji": "kaze",
+            "tags": [
+              "weather"
+            ],
+            "module": "Hirigana 4",
+            "lesson": 2
+          },
+          {
+            "id": 41,
+            "english": "map",
+            "kana": "ちず",
+            "kanji": null,
+            "romanji": "chizu",
+            "tags": [
+              "object"
+            ],
+            "module": "Hirigana 4",
+            "lesson": 2
+          }
+        ],
+        "4": [
+          {
+            "id": 42,
+            "english": "fruit",
+            "kana": "くだもの",
+            "kanji": null,
+            "romanji": "kudamono",
+            "tags": [
+              "food"
+            ],
+            "module": "Hirigana 4",
+            "lesson": 4
+          },
+          {
+            "id": 43,
+            "english": "telephone",
+            "kana": "でんわ",
+            "kanji": null,
+            "romanji": "denwa",
+            "tags": [
+              "object"
+            ],
+            "module": "Hirigana 4",
+            "lesson": 4
+          },
+          {
+            "id": 44,
+            "english": "bag",
+            "kana": "かばん",
+            "kanji": null,
+            "romanji": "kaban",
+            "tags": [
+              "object"
+            ],
+            "module": "Hirigana 4",
+            "lesson": 4
+          }
+        ],
+        "5": [
+          {
+            "id": 45,
+            "english": "pencil",
+            "kana": "えんぴつ",
+            "kanji": null,
+            "romanji": "enpitsu",
+            "tags": [
+              "object"
+            ],
+            "module": "Hirigana 4",
+            "lesson": 5
+          }
+        ],
+        "6": [
+          {
+            "id": 46,
+            "english": "today",
+            "kana": "きょう",
+            "kanji": "今日",
+            "romanji": "kyou",
+            "tags": [
+              "time"
+            ],
+            "module": "Hirigana 4",
+            "lesson": 6
+          },
+          {
+            "id": 47,
+            "english": "tea",
+            "kana": "おちゃ",
+            "kanji": null,
+            "romanji": "ocha",
+            "tags": [
+              "drink"
+            ],
+            "module": "Hirigana 4",
+            "lesson": 6
+          },
+          {
+            "id": 48,
+            "english": "nine",
+            "kana": "きゅう",
+            "kanji": null,
+            "romanji": "kyuu",
+            "tags": [
+              "number"
+            ],
+            "module": "Hirigana 4",
+            "lesson": 6
+          }
+        ],
+        "7": [
+          {
+            "id": 49,
+            "english": "school",
+            "kana": "がっこう",
+            "kanji": "学校",
+            "romanji": "gakkou",
+            "tags": [
+              "place"
+            ],
+            "module": "Hirigana 4",
+            "lesson": 7
+          }
+        ]
+      },
+      "totalWords": 11
+    },
+    "Hobby 1": {
+      "name": "Hobby 1",
+      "lessons": {
+        "1": [
+          {
+            "id": 210,
+            "english": "movie",
+            "kana": "えいが",
+            "kanji": null,
+            "romanji": "eiga",
+            "tags": [
+              "object"
+            ],
+            "module": "Hobby 1",
+            "lesson": 1
+          },
+          {
+            "id": 211,
+            "english": "watch",
+            "kana": "みます",
+            "kanji": null,
+            "romanji": "mimasu",
+            "tags": [
+              "verb"
+            ],
+            "module": "Hobby 1",
+            "lesson": 1
+          },
+          {
+            "id": 212,
+            "english": "listen",
+            "kana": "ききます",
+            "kanji": "聞きます",
+            "romanji": "kikimasu",
+            "tags": [
+              "verb"
+            ],
+            "module": "Hobby 1",
+            "lesson": 1
+          },
+          {
+            "id": 213,
+            "english": "music",
+            "kana": "おんがく",
+            "kanji": null,
+            "romanji": "ongaku",
+            "tags": [
+              "object"
+            ],
+            "module": "Hobby 1",
+            "lesson": 1
+          },
+          {
+            "id": 214,
+            "english": "letter",
+            "kana": "てがみ",
+            "kanji": null,
+            "romanji": "tegami",
+            "tags": [
+              "object"
+            ],
+            "module": "Hobby 1",
+            "lesson": 1
+          },
+          {
+            "id": 215,
+            "english": "write",
+            "kana": "かきます",
+            "kanji": "書きます",
+            "romanji": "kakimasu",
+            "tags": [
+              "verb"
+            ],
+            "module": "Hobby 1",
+            "lesson": 1
+          },
+          {
+            "id": 216,
+            "english": "Not much",
+            "kana": "あまり",
+            "kanji": null,
+            "romanji": "amari",
+            "tags": [
+              "amount"
+            ],
+            "module": "Hobby 1",
+            "lesson": 1
+          }
+        ],
+        "2": [
+          {
+            "id": 217,
+            "english": "song",
+            "kana": "うた",
+            "kanji": null,
+            "romanji": "uta",
+            "tags": [
+              "object"
+            ],
+            "module": "Hobby 1",
+            "lesson": 2
+          },
+          {
+            "id": 218,
+            "english": "Run",
+            "kana": "はしる",
+            "kanji": null,
+            "romanji": "hashiru",
+            "tags": [
+              "verb"
+            ],
+            "module": "Hobby 1",
+            "lesson": 2
+          },
+          {
+            "id": 219,
+            "english": "Walk",
+            "kana": "さんぽ",
+            "kanji": null,
+            "romanji": "sanpo",
+            "tags": [
+              "verb"
+            ],
+            "module": "Hobby 1",
+            "lesson": 2
+          },
+          {
+            "id": 220,
+            "english": "swim",
+            "kana": "およぎます",
+            "kanji": null,
+            "romanji": "oyogimasu",
+            "tags": [
+              "verb"
+            ],
+            "module": "Hobby 1",
+            "lesson": 2
+          },
+          {
+            "id": 221,
+            "english": "Play",
+            "kana": "あそびます",
+            "kanji": null,
+            "romanji": "asobimasu",
+            "tags": [
+              "verb"
+            ],
+            "module": "Hobby 1",
+            "lesson": 2
+          },
+          {
+            "id": 222,
+            "english": "sing",
+            "kana": "うたいます",
+            "kanji": null,
+            "romanji": "utaimasu",
+            "tags": [
+              "verb"
+            ],
+            "module": "Hobby 1",
+            "lesson": 2
+          }
+        ],
+        "3": [
+          {
+            "id": 224,
+            "english": "to draw",
+            "kana": "かきます",
+            "kanji": null,
+            "romanji": "kakimasu",
+            "tags": [
+              "verb"
+            ],
+            "module": "Hobby 1",
+            "lesson": 3
+          },
+          {
+            "id": 225,
+            "english": "to learn",
+            "kana": "ならいます",
+            "kanji": null,
+            "romanji": "naraimasu",
+            "tags": [
+              "verb"
+            ],
+            "module": "Hobby 1",
+            "lesson": 3
+          },
+          {
+            "id": 226,
+            "english": "to read",
+            "kana": "よみます",
+            "kanji": "読みます",
+            "romanji": "yomimasu",
+            "tags": [
+              "verb"
+            ],
+            "module": "Hobby 1",
+            "lesson": 3
+          }
+        ],
+        "4": [
+          {
+            "id": 227,
+            "english": "often",
+            "kana": "よく",
+            "kanji": null,
+            "romanji": "yoku",
+            "tags": [
+              "time"
+            ],
+            "module": "Hobby 1",
+            "lesson": 4
+          },
+          {
+            "id": 228,
+            "english": "sometimes",
+            "kana": "ときどき",
+            "kanji": null,
+            "romanji": "tokidoki",
+            "tags": [
+              "time"
+            ],
+            "module": "Hobby 1",
+            "lesson": 4
+          },
+          {
+            "id": 229,
+            "english": "to take",
+            "kana": "とります",
+            "kanji": null,
+            "romanji": "torimasu",
+            "tags": [
+              "time"
+            ],
+            "module": "Hobby 1",
+            "lesson": 4
+          },
+          {
+            "id": 230,
+            "english": "picture",
+            "kana": "しゃしん",
+            "kanji": null,
+            "romanji": "shashin",
+            "tags": [
+              "object"
+            ],
+            "module": "Hobby 1",
+            "lesson": 4
+          },
+          {
+            "id": 231,
+            "english": "always",
+            "kana": "いつも",
+            "kanji": null,
+            "romanji": "itsumo",
+            "tags": [
+              "time"
+            ],
+            "module": "Hobby 1",
+            "lesson": 4
+          },
+          {
+            "id": 232,
+            "english": "travel",
+            "kana": "りょこうします",
+            "kanji": null,
+            "romanji": "ryokoushimasu",
+            "tags": [
+              "verb_noun"
+            ],
+            "module": "Hobby 1",
+            "lesson": 4
+          }
+        ]
+      },
+      "totalWords": 22
+    },
+    "Home": {
+      "name": "Home",
+      "lessons": {
+        "1": [
+          {
+            "id": 101,
+            "english": "toilet",
+            "kana": "トイレ",
+            "kanji": null,
+            "romanji": "toire",
+            "tags": [
+              "hygiene"
+            ],
+            "module": "Home",
+            "lesson": 1
+          },
+          {
+            "id": 102,
+            "english": "pet",
+            "kana": "ペット",
+            "kanji": null,
+            "romanji": "petto",
+            "tags": [
+              "person"
+            ],
+            "module": "Home",
+            "lesson": 1
+          }
+        ],
+        "2": [
+          {
+            "id": 103,
+            "english": "pool",
+            "kana": "プール",
+            "kanji": null,
+            "romanji": "puru",
+            "tags": [
+              "place"
+            ],
+            "module": "Home",
+            "lesson": 2
+          },
+          {
+            "id": 104,
+            "english": "table",
+            "kana": "テーブル",
+            "kanji": null,
+            "romanji": "teburu",
+            "tags": [
+              "object"
+            ],
+            "module": "Home",
+            "lesson": 2
+          }
+        ],
+        "3": [
+          {
+            "id": 105,
+            "english": "bathtub",
+            "kana": "おふろ",
+            "kanji": null,
+            "romanji": "ofuro",
+            "tags": [
+              "hygiene"
+            ],
+            "module": "Home",
+            "lesson": 3
+          },
+          {
+            "id": 106,
+            "english": "kitchen",
+            "kana": "だいどころ",
+            "kanji": null,
+            "romanji": "daidokoro",
+            "tags": [
+              "place"
+            ],
+            "module": "Home",
+            "lesson": 3
+          }
+        ],
+        "4": [
+          {
+            "id": 107,
+            "english": "window",
+            "kana": "まど",
+            "kanji": null,
+            "romanji": "mado",
+            "tags": [
+              "object"
+            ],
+            "module": "Home",
+            "lesson": 4
+          },
+          {
+            "id": 108,
+            "english": "home",
+            "kana": "いえ",
+            "kanji": null,
+            "romanji": "ie",
+            "tags": [
+              "place"
+            ],
+            "module": "Home",
+            "lesson": 4
+          },
+          {
+            "id": 109,
+            "english": "yard",
+            "kana": "にわ",
+            "kanji": null,
+            "romanji": "niwa",
+            "tags": [
+              "place"
+            ],
+            "module": "Home",
+            "lesson": 4
+          }
+        ],
+        "6": [
+          {
+            "id": 110,
+            "english": "how old",
+            "kana": "いくつ",
+            "kanji": null,
+            "romanji": "ikutsu",
+            "tags": [
+              "question"
+            ],
+            "module": "Home",
+            "lesson": 6
+          },
+          {
+            "id": 111,
+            "english": "desk",
+            "kana": "つくえ",
+            "kanji": null,
+            "romanji": "tsukue",
+            "tags": [
+              "object"
+            ],
+            "module": "Home",
+            "lesson": 6
+          },
+          {
+            "id": 112,
+            "english": "chair",
+            "kana": "いす",
+            "kanji": null,
+            "romanji": "isu",
+            "tags": [
+              "object"
+            ],
+            "module": "Home",
+            "lesson": 6
+          },
+          {
+            "id": 113,
+            "english": "how many",
+            "kana": "いくつ",
+            "kanji": null,
+            "romanji": "ikutsu",
+            "tags": [
+              "question"
+            ],
+            "module": "Home",
+            "lesson": 6
+          }
+        ]
+      },
+      "totalWords": 13
+    },
+    "Intro": {
+      "name": "Intro",
+      "lessons": {
+        "3": [
+          {
+            "id": 50,
+            "english": "person",
+            "kana": "じん",
+            "kanji": "人",
+            "romanji": "jin",
+            "tags": [
+              "person"
+            ],
+            "module": "Intro",
+            "lesson": 3
+          },
+          {
+            "id": 51,
+            "english": "nice to meet you",
+            "kana": "はじめまして",
+            "kanji": null,
+            "romanji": "hajimemashite",
+            "tags": [
+              "greeting"
+            ],
+            "module": "Intro",
+            "lesson": 3
+          },
+          {
+            "id": 52,
+            "english": "from",
+            "kana": "しゅっしん",
+            "kanji": null,
+            "romanji": "shusshin",
+            "tags": [
+              "basic"
+            ],
+            "module": "Intro",
+            "lesson": 3
+          }
+        ],
+        "4": [
+          {
+            "id": 53,
+            "english": "china",
+            "kana": "ちゅうごく",
+            "kanji": "中国",
+            "romanji": "chuugoku",
+            "tags": [
+              "country"
+            ],
+            "module": "Intro",
+            "lesson": 4
+          },
+          {
+            "id": 54,
+            "english": "japan",
+            "kana": "にほん",
+            "kanji": "にほｎ",
+            "romanji": "nihon",
+            "tags": [
+              "country"
+            ],
+            "module": "Intro",
+            "lesson": 4
+          },
+          {
+            "id": 55,
+            "english": "book",
+            "kana": "ほん",
+            "kanji": "本",
+            "romanji": "hon",
+            "tags": [
+              "object"
+            ],
+            "module": "Intro",
+            "lesson": 4
+          }
+        ],
+        "5": [
+          {
+            "id": 56,
+            "english": "called",
+            "kana": "といいます",
+            "kanji": null,
+            "romanji": "toiimasu",
+            "tags": [
+              "basic"
+            ],
+            "module": "Intro",
+            "lesson": 5
+          }
+        ]
+      },
+      "totalWords": 7
+    },
+    "Intro 2": {
+      "name": "Intro 2",
+      "lessons": {
+        "2": [
+          {
+            "id": 57,
+            "english": "teacher",
+            "kana": "せんせい",
+            "kanji": "先生",
+            "romanji": "sensei",
+            "tags": [
+              "person"
+            ],
+            "module": "Intro 2",
+            "lesson": 2
+          },
+          {
+            "id": 58,
+            "english": "student",
+            "kana": "がくせい",
+            "kanji": "学生",
+            "romanji": "gakusei",
+            "tags": [
+              "person"
+            ],
+            "module": "Intro 2",
+            "lesson": 2
+          }
+        ],
+        "4": [
+          {
+            "id": 59,
+            "english": "english",
+            "kana": "えいご",
+            "kanji": "英語",
+            "romanji": "eigo",
+            "tags": [
+              "basic"
+            ],
+            "module": "Intro 2",
+            "lesson": 4
+          },
+          {
+            "id": 60,
+            "english": "speak",
+            "kana": "はなせます",
+            "kanji": null,
+            "romanji": "hanasemasu",
+            "tags": [
+              "verb"
+            ],
+            "module": "Intro 2",
+            "lesson": 4
+          }
+        ],
+        "5": [
+          {
+            "id": 61,
+            "english": "name",
+            "kana": "なまえ",
+            "kanji": "名前",
+            "romanji": "namae",
+            "tags": [
+              "basic"
+            ],
+            "module": "Intro 2",
+            "lesson": 5
+          },
+          {
+            "id": 62,
+            "english": "what",
+            "kana": "なに",
+            "kanji": "何",
+            "romanji": "nani",
+            "tags": [
+              "question"
+            ],
+            "module": "Intro 2",
+            "lesson": 5
+          },
+          {
+            "id": 63,
+            "english": "of course",
+            "kana": "もちろん",
+            "kanji": null,
+            "romanji": "mochiron",
+            "tags": [
+              "saying"
+            ],
+            "module": "Intro 2",
+            "lesson": 5
+          },
+          {
+            "id": 64,
+            "english": "fine",
+            "kana": "げんき",
+            "kanji": "元気",
+            "romanji": "genki",
+            "tags": [
+              "greeting"
+            ],
+            "module": "Intro 2",
+            "lesson": 5
+          }
+        ]
+      },
+      "totalWords": 8
+    },
+    "Intro 3": {
+      "name": "Intro 3",
+      "lessons": {
+        "1": [
+          {
+            "id": 114,
+            "english": "live",
+            "kana": "すんでいます",
+            "kanji": null,
+            "romanji": "sundeimasu",
+            "tags": [
+              "basic"
+            ],
+            "module": "Intro 3",
+            "lesson": 1
+          }
+        ],
+        "2": [
+          {
+            "id": 115,
+            "english": "foreigner",
+            "kana": "がいこくじん",
+            "kanji": "外国人",
+            "romanji": "gaikokujin",
+            "tags": [
+              "person"
+            ],
+            "module": "Intro 3",
+            "lesson": 2
+          },
+          {
+            "id": 116,
+            "english": "not right",
+            "kana": "ちがい",
+            "kanji": null,
+            "romanji": "chigai",
+            "tags": [
+              "saying"
+            ],
+            "module": "Intro 3",
+            "lesson": 2
+          }
+        ],
+        "3": [
+          {
+            "id": 117,
+            "english": "year",
+            "kana": "ねん",
+            "kanji": "年",
+            "romanji": "nen",
+            "tags": [
+              "time"
+            ],
+            "module": "Intro 3",
+            "lesson": 3
+          },
+          {
+            "id": 118,
+            "english": "middle school student",
+            "kana": "ちゅうがくせい",
+            "kanji": "中学生",
+            "romanji": "chuugakusei",
+            "tags": [
+              "person"
+            ],
+            "module": "Intro 3",
+            "lesson": 3
+          },
+          {
+            "id": 119,
+            "english": "high school student",
+            "kana": "こうこうせい",
+            "kanji": "高校生",
+            "romanji": "koukousei",
+            "tags": [
+              "person"
+            ],
+            "module": "Intro 3",
+            "lesson": 3
+          },
+          {
+            "id": 120,
+            "english": "College student",
+            "kana": "だいがくせい",
+            "kanji": "大学生",
+            "romanji": "daigakusei",
+            "tags": [
+              "person"
+            ],
+            "module": "Intro 3",
+            "lesson": 3
+          },
+          {
+            "id": 121,
+            "english": "elementary school student",
+            "kana": "しょうがくせい",
+            "kanji": "小学生",
+            "romanji": "shougakusei",
+            "tags": [
+              "person"
+            ],
+            "module": "Intro 3",
+            "lesson": 3
+          }
+        ]
+      },
+      "totalWords": 8
+    },
+    "Other": {
+      "name": "Other",
+      "lessons": {
+        "1": [
+          {
+            "id": 122,
+            "english": "programmer",
+            "kana": "プログラマー",
+            "kanji": null,
+            "romanji": "purogurama",
+            "tags": [
+              "person"
+            ],
+            "module": "Other",
+            "lesson": 1
+          },
+          {
+            "id": 223,
+            "english": "good work",
+            "kana": "おつかれさまでした",
+            "kanji": null,
+            "romanji": "otsukaresamadeshita",
+            "tags": [
+              "saying"
+            ],
+            "module": "Other",
+            "lesson": 1
+          },
+          {
+            "id": 233,
+            "english": "it is",
+            "kana": "です",
+            "kanji": null,
+            "romanji": "desu",
+            "tags": [
+              "sentence"
+            ],
+            "module": "Other",
+            "lesson": 1
+          },
+          {
+            "id": 234,
+            "english": "following along",
+            "kana": "そうだね",
+            "kanji": null,
+            "romanji": null,
+            "tags": [
+              "responses"
+            ],
+            "module": "Other",
+            "lesson": 1
+          },
+          {
+            "id": 235,
+            "english": "oh yeah",
+            "kana": "そうですね",
+            "kanji": null,
+            "romanji": null,
+            "tags": [
+              "responses"
+            ],
+            "module": "Other",
+            "lesson": 1
+          },
+          {
+            "id": 236,
+            "english": "I am following along",
+            "kana": "なるほど",
+            "kanji": null,
+            "romanji": null,
+            "tags": [
+              "responses"
+            ],
+            "module": "Other",
+            "lesson": 1
+          },
+          {
+            "id": 237,
+            "english": "I understand",
+            "kana": "わかった",
+            "kanji": null,
+            "romanji": null,
+            "tags": [
+              "responses"
+            ],
+            "module": "Other",
+            "lesson": 1
+          },
+          {
+            "id": 238,
+            "english": "I do not understand",
+            "kana": "わかりません",
+            "kanji": null,
+            "romanji": null,
+            "tags": [
+              "responses"
+            ],
+            "module": "Other",
+            "lesson": 1
+          },
+          {
+            "id": 239,
+            "english": "hmm",
+            "kana": "あの",
+            "kanji": null,
+            "romanji": null,
+            "tags": [
+              "responses"
+            ],
+            "module": "Other",
+            "lesson": 1
+          },
+          {
+            "id": 240,
+            "english": "umm",
+            "kana": "えっと",
+            "kanji": null,
+            "romanji": null,
+            "tags": [
+              "responses"
+            ],
+            "module": "Other",
+            "lesson": 1
+          },
+          {
+            "id": 241,
+            "english": "what is it",
+            "kana": "なんだっけ",
+            "kanji": null,
+            "romanji": null,
+            "tags": [
+              "responses"
+            ],
+            "module": "Other",
+            "lesson": 1
+          },
+          {
+            "id": 242,
+            "english": "again please",
+            "kana": "もおいちどおねがいします",
+            "kanji": null,
+            "romanji": null,
+            "tags": [
+              "responses"
+            ],
+            "module": "Other",
+            "lesson": 1
+          },
+          {
+            "id": 243,
+            "english": "but",
+            "kana": "でも",
+            "kanji": null,
+            "romanji": null,
+            "tags": [
+              "responses"
+            ],
+            "module": "Other",
+            "lesson": 1
+          }
+        ]
+      },
+      "totalWords": 13
+    },
+    "Position": {
+      "name": "Position",
+      "lessons": {
+        "1": [
+          {
+            "id": 190,
+            "english": "down",
+            "kana": "した",
+            "kanji": "下",
+            "romanji": "shita",
+            "tags": [
+              "direction"
+            ],
+            "module": "Position",
+            "lesson": 1
+          },
+          {
+            "id": 191,
+            "english": "Up",
+            "kana": "うえ",
+            "kanji": "上",
+            "romanji": "ue",
+            "tags": [
+              "direction"
+            ],
+            "module": "Position",
+            "lesson": 1
+          },
+          {
+            "id": 192,
+            "english": "left",
+            "kana": "ひだり",
+            "kanji": "左",
+            "romanji": "hidari",
+            "tags": [
+              "direction"
+            ],
+            "module": "Position",
+            "lesson": 1
+          },
+          {
+            "id": 193,
+            "english": "right",
+            "kana": "みぎ",
+            "kanji": "右",
+            "romanji": "migi",
+            "tags": [
+              "direction"
+            ],
+            "module": "Position",
+            "lesson": 1
+          }
+        ],
+        "2": [
+          {
+            "id": 194,
+            "english": "A lot",
+            "kana": "たくさん",
+            "kanji": null,
+            "romanji": "takusan",
+            "tags": [
+              "Amount"
+            ],
+            "module": "Position",
+            "lesson": 2
+          },
+          {
+            "id": 195,
+            "english": "A little",
+            "kana": "ちょっと",
+            "kanji": null,
+            "romanji": "chotto",
+            "tags": [
+              "Amount"
+            ],
+            "module": "Position",
+            "lesson": 2
+          },
+          {
+            "id": 196,
+            "english": "before",
+            "kana": "まえ",
+            "kanji": "前",
+            "romanji": "mae",
+            "tags": [
+              "direction"
+            ],
+            "module": "Position",
+            "lesson": 2
+          },
+          {
+            "id": 197,
+            "english": "In front of",
+            "kana": "のまえに",
+            "kanji": "の前に",
+            "romanji": "nomaeni",
+            "tags": [
+              "direction"
+            ],
+            "module": "Position",
+            "lesson": 2
+          },
+          {
+            "id": 198,
+            "english": "between",
+            "kana": "のまに",
+            "kanji": "の間に",
+            "romanji": "nomani",
+            "tags": [
+              "direction"
+            ],
+            "module": "Position",
+            "lesson": 2
+          },
+          {
+            "id": 199,
+            "english": "Next to",
+            "kana": "となり",
+            "kanji": null,
+            "romanji": "tonari",
+            "tags": [
+              "direction"
+            ],
+            "module": "Position",
+            "lesson": 2
+          },
+          {
+            "id": 200,
+            "english": "Behind",
+            "kana": "うしろに",
+            "kanji": "後ろに",
+            "romanji": "ushironi",
+            "tags": [
+              "direction"
+            ],
+            "module": "Position",
+            "lesson": 2
+          },
+          {
+            "id": 201,
+            "english": "Inside",
+            "kana": "なか",
+            "kanji": "中",
+            "romanji": "naka",
+            "tags": [
+              "direction"
+            ],
+            "module": "Position",
+            "lesson": 2
+          }
+        ],
+        "3": [
+          {
+            "id": 202,
+            "english": "bed",
+            "kana": "ベッド",
+            "kanji": null,
+            "romanji": "beddo",
+            "tags": [
+              "object"
+            ],
+            "module": "Position",
+            "lesson": 3
+          },
+          {
+            "id": 203,
+            "english": "small",
+            "kana": "ちさい",
+            "kanji": "小さい",
+            "romanji": "chisai",
+            "tags": [
+              "amount"
+            ],
+            "module": "Position",
+            "lesson": 3
+          },
+          {
+            "id": 204,
+            "english": "bookshelf",
+            "kana": "ほんだな",
+            "kanji": "本だな",
+            "romanji": "hondana",
+            "tags": [
+              "object"
+            ],
+            "module": "Position",
+            "lesson": 3
+          },
+          {
+            "id": 205,
+            "english": "Long",
+            "kana": "ながい",
+            "kanji": "長い",
+            "romanji": "nagai",
+            "tags": [
+              "adjective"
+            ],
+            "module": "Position",
+            "lesson": 3
+          }
+        ],
+        "4": [
+          {
+            "id": 206,
+            "english": "new",
+            "kana": "あたらしい",
+            "kanji": null,
+            "romanji": "atarashii",
+            "tags": [
+              "adjective"
+            ],
+            "module": "Position",
+            "lesson": 4
+          },
+          {
+            "id": 207,
+            "english": "low",
+            "kana": "ひくい",
+            "kanji": null,
+            "romanji": "hikui",
+            "tags": [
+              "adjective"
+            ],
+            "module": "Position",
+            "lesson": 4
+          },
+          {
+            "id": 208,
+            "english": "short",
+            "kana": "みじかい",
+            "kanji": null,
+            "romanji": "mijikai",
+            "tags": [
+              "adjective"
+            ],
+            "module": "Position",
+            "lesson": 4
+          },
+          {
+            "id": 209,
+            "english": "old",
+            "kana": "ふるい",
+            "kanji": null,
+            "romanji": "furui",
+            "tags": [
+              "adjective"
+            ],
+            "module": "Position",
+            "lesson": 4
+          }
+        ]
+      },
+      "totalWords": 20
+    },
+    "Restaurant": {
+      "name": "Restaurant",
+      "lessons": {
+        "1": [
+          {
+            "id": 145,
+            "english": "menu",
+            "kana": "メニュー",
+            "kanji": null,
+            "romanji": "menyu",
+            "tags": [
+              "object"
+            ],
+            "module": "Restaurant",
+            "lesson": 1
+          },
+          {
+            "id": 146,
+            "english": "restaurant",
+            "kana": "レストラン",
+            "kanji": null,
+            "romanji": "resutoran",
+            "tags": [
+              "place"
+            ],
+            "module": "Restaurant",
+            "lesson": 1
+          },
+          {
+            "id": 147,
+            "english": "dinner",
+            "kana": "ばんごはん",
+            "kanji": null,
+            "romanji": "bangohan",
+            "tags": [
+              "food"
+            ],
+            "module": "Restaurant",
+            "lesson": 1
+          },
+          {
+            "id": 148,
+            "english": "lunch",
+            "kana": "ひるごはん",
+            "kanji": null,
+            "romanji": "hirugohan",
+            "tags": [
+              "food"
+            ],
+            "module": "Restaurant",
+            "lesson": 1
+          }
+        ],
+        "2": [
+          {
+            "id": 149,
+            "english": "1000",
+            "kana": "せん",
+            "kanji": "千",
+            "romanji": "sen",
+            "tags": [
+              "number_big"
+            ],
+            "module": "Restaurant",
+            "lesson": 2
+          },
+          {
+            "id": 150,
+            "english": "100",
+            "kana": "ひゃく",
+            "kanji": "百",
+            "romanji": "hyaku",
+            "tags": [
+              "number_big"
+            ],
+            "module": "Restaurant",
+            "lesson": 2
+          },
+          {
+            "id": 151,
+            "english": "10000",
+            "kana": "まん",
+            "kanji": "万",
+            "romanji": "man",
+            "tags": [
+              "number_big"
+            ],
+            "module": "Restaurant",
+            "lesson": 2
+          }
+        ],
+        "3": [
+          {
+            "id": 152,
+            "english": "how much",
+            "kana": "いくら",
+            "kanji": null,
+            "romanji": "ikura",
+            "tags": [
+              "question"
+            ],
+            "module": "Restaurant",
+            "lesson": 3
+          },
+          {
+            "id": 153,
+            "english": "breakfast",
+            "kana": "あさごはん",
+            "kanji": null,
+            "romanji": "asagohan",
+            "tags": [
+              "food"
+            ],
+            "module": "Restaurant",
+            "lesson": 3
+          },
+          {
+            "id": 154,
+            "english": "foreign exchange student",
+            "kana": "りゅうがくせい",
+            "kanji": "りゅうがく生",
+            "romanji": "ryuugakusei",
+            "tags": [
+              "person"
+            ],
+            "module": "Restaurant",
+            "lesson": 3
+          }
+        ],
+        "4": [
+          {
+            "id": 155,
+            "english": "which",
+            "kana": "どの",
+            "kanji": null,
+            "romanji": "dono",
+            "tags": [
+              "question"
+            ],
+            "module": "Restaurant",
+            "lesson": 4
+          },
+          {
+            "id": 156,
+            "english": "tastes bad",
+            "kana": "まずい",
+            "kanji": null,
+            "romanji": "mazui",
+            "tags": [
+              "adjectives"
+            ],
+            "module": "Restaurant",
+            "lesson": 4
+          }
+        ],
+        "5": [
+          {
+            "id": 157,
+            "english": "hot",
+            "kana": "あつい",
+            "kanji": null,
+            "romanji": "atsui",
+            "tags": [
+              "weather"
+            ],
+            "module": "Restaurant",
+            "lesson": 5
+          },
+          {
+            "id": 158,
+            "english": "cold",
+            "kana": "つめたい",
+            "kanji": null,
+            "romanji": "tsumetai",
+            "tags": [
+              "weather"
+            ],
+            "module": "Restaurant",
+            "lesson": 5
+          },
+          {
+            "id": 159,
+            "english": "dont like",
+            "kana": "すきじゃない",
+            "kanji": "好きじゃない",
+            "romanji": "sukijanai",
+            "tags": [
+              "verb_pleasure"
+            ],
+            "module": "Restaurant",
+            "lesson": 5
+          }
+        ],
+        "6": [
+          {
+            "id": 160,
+            "english": "cheap",
+            "kana": "やすい",
+            "kanji": null,
+            "romanji": "yasui",
+            "tags": [
+              "adjectives"
+            ],
+            "module": "Restaurant",
+            "lesson": 6
+          },
+          {
+            "id": 161,
+            "english": "expensive",
+            "kana": "たかい",
+            "kanji": "高い",
+            "romanji": "takai",
+            "tags": [
+              "adjectives"
+            ],
+            "module": "Restaurant",
+            "lesson": 6
+          },
+          {
+            "id": 162,
+            "english": "dont like",
+            "kana": "きらい",
+            "kanji": null,
+            "romanji": "kirai",
+            "tags": [
+              "adjectives"
+            ],
+            "module": "Restaurant",
+            "lesson": 6
+          },
+          {
+            "id": 163,
+            "english": "spicy",
+            "kana": "からい",
+            "kanji": null,
+            "romanji": "karai",
+            "tags": [
+              "adjectives"
+            ],
+            "module": "Restaurant",
+            "lesson": 6
+          },
+          {
+            "id": 164,
+            "english": "high",
+            "kana": "たかい",
+            "kanji": "高い",
+            "romanji": "takai",
+            "tags": [
+              "adjectives"
+            ],
+            "module": "Restaurant",
+            "lesson": 6
+          }
+        ]
+      },
+      "totalWords": 20
+    },
+    "Time 1": {
+      "name": "Time 1",
+      "lessons": {
+        "2": [
+          {
+            "id": 86,
+            "english": "hour",
+            "kana": "じ",
+            "kanji": "時",
+            "romanji": "ji",
+            "tags": [
+              "time"
+            ],
+            "module": "Time 1",
+            "lesson": 2
+          }
+        ],
+        "3": [
+          {
+            "id": 87,
+            "english": "minute",
+            "kana": "ふん",
+            "kanji": "分",
+            "romanji": "fun",
+            "tags": [
+              "time"
+            ],
+            "module": "Time 1",
+            "lesson": 3
+          },
+          {
+            "id": 88,
+            "english": "now",
+            "kana": "いま",
+            "kanji": "今",
+            "romanji": "ima",
+            "tags": [
+              "time"
+            ],
+            "module": "Time 1",
+            "lesson": 3
+          }
+        ]
+      },
+      "totalWords": 3
+    },
+    "Time 2": {
+      "name": "Time 2",
+      "lessons": {
+        "1": [
+          {
+            "id": 89,
+            "english": "seven",
+            "kana": "しち",
+            "kanji": "七",
+            "romanji": "shichi",
+            "tags": [
+              "number"
+            ],
+            "module": "Time 2",
+            "lesson": 1
+          },
+          {
+            "id": 90,
+            "english": "eight",
+            "kana": "はち",
+            "kanji": "八",
+            "romanji": "hachi",
+            "tags": [
+              "number"
+            ],
+            "module": "Time 2",
+            "lesson": 1
+          },
+          {
+            "id": 123,
+            "english": "nine",
+            "kana": "く",
+            "kanji": "九",
+            "romanji": "ku",
+            "tags": [
+              "number"
+            ],
+            "module": "Time 2",
+            "lesson": 1
+          }
+        ],
+        "3": [
+          {
+            "id": 91,
+            "english": "ten",
+            "kana": "じゅう",
+            "kanji": "十",
+            "romanji": "juu",
+            "tags": [
+              "number_big"
+            ],
+            "module": "Time 2",
+            "lesson": 3
+          },
+          {
+            "id": 92,
+            "english": "half",
+            "kana": "はん",
+            "kanji": "半",
+            "romanji": "han",
+            "tags": [
+              "number_big"
+            ],
+            "module": "Time 2",
+            "lesson": 3
+          }
+        ]
+      },
+      "totalWords": 5
+    },
+    "Time 3": {
+      "name": "Time 3",
+      "lessons": {
+        "1": [
+          {
+            "id": 93,
+            "english": "go",
+            "kana": "いき",
+            "kanji": "行き",
+            "romanji": "iki",
+            "tags": [
+              "verb"
+            ],
+            "module": "Time 3",
+            "lesson": 1
+          },
+          {
+            "id": 94,
+            "english": "office",
+            "kana": "かいしゃ",
+            "kanji": null,
+            "romanji": "kaisha",
+            "tags": [
+              "place"
+            ],
+            "module": "Time 3",
+            "lesson": 1
+          },
+          {
+            "id": 95,
+            "english": "around",
+            "kana": "ごろ",
+            "kanji": null,
+            "romanji": "goro",
+            "tags": [
+              "time"
+            ],
+            "module": "Time 3",
+            "lesson": 1
+          }
+        ],
+        "2": [
+          {
+            "id": 97,
+            "english": "pm",
+            "kana": "ごご",
+            "kanji": "午後",
+            "romanji": "gogo",
+            "tags": [
+              "time"
+            ],
+            "module": "Time 3",
+            "lesson": 2
+          },
+          {
+            "id": 98,
+            "english": "wake up",
+            "kana": "おきます",
+            "kanji": null,
+            "romanji": "okimasu",
+            "tags": [
+              "verb_energy"
+            ],
+            "module": "Time 3",
+            "lesson": 2
+          },
+          {
+            "id": 99,
+            "english": "sleep",
+            "kana": "ねます",
+            "kanji": null,
+            "romanji": "nemasu",
+            "tags": [
+              "verb_energy"
+            ],
+            "module": "Time 3",
+            "lesson": 2
+          },
+          {
+            "id": 100,
+            "english": "midnight",
+            "kana": "ごぜんれい",
+            "kanji": null,
+            "romanji": "gozenrei",
+            "tags": [
+              "time"
+            ],
+            "module": "Time 3",
+            "lesson": 2
+          }
+        ],
+        "3": [
+          {
+            "id": 96,
+            "english": "am",
+            "kana": "ごぜん",
+            "kanji": "午前",
+            "romanji": "gozen",
+            "tags": [
+              "time"
+            ],
+            "module": "Time 3",
+            "lesson": 3
+          }
+        ]
+      },
+      "totalWords": 8
+    }
+  },
+  "allWords": [
+    {
+      "id": 1,
+      "english": "one",
+      "kana": "いち",
+      "kanji": null,
+      "romanji": "ichi",
+      "tags": [
+        "number"
+      ],
+      "module": "Hirigana 1",
+      "lesson": 1
+    },
+    {
+      "id": 2,
+      "english": "two",
+      "kana": "に",
+      "kanji": null,
+      "romanji": "ni",
+      "tags": [
+        "number"
+      ],
+      "module": "Hirigana 1",
+      "lesson": 1
+    },
+    {
+      "id": 3,
+      "english": "three",
+      "kana": "さん",
+      "kanji": null,
+      "romanji": "san",
+      "tags": [
+        "number"
+      ],
+      "module": "Hirigana 1",
+      "lesson": 2
+    },
+    {
+      "id": 4,
+      "english": "four",
+      "kana": "よん",
+      "kanji": "四",
+      "romanji": "yon",
+      "tags": [
+        "number"
+      ],
+      "module": "Hirigana 1",
+      "lesson": 2
+    },
+    {
+      "id": 5,
+      "english": "six",
+      "kana": "ろく",
+      "kanji": null,
+      "romanji": "roku",
+      "tags": [
+        "number"
+      ],
+      "module": "Hirigana 1",
+      "lesson": 3
+    },
+    {
+      "id": 6,
+      "english": "seven",
+      "kana": "なな",
+      "kanji": null,
+      "romanji": "nana",
+      "tags": [
+        "number"
+      ],
+      "module": "Hirigana 1",
+      "lesson": 3
+    },
+    {
+      "id": 7,
+      "english": "good morning",
+      "kana": "おはよう",
+      "kanji": null,
+      "romanji": "ohayou",
+      "tags": [
+        "greeting"
+      ],
+      "module": "Hirigana 1",
+      "lesson": 4
+    },
+    {
+      "id": 8,
+      "english": "yes",
+      "kana": "はい",
+      "kanji": null,
+      "romanji": "hai",
+      "tags": [
+        "basic"
+      ],
+      "module": "Hirigana 1",
+      "lesson": 4
+    },
+    {
+      "id": 9,
+      "english": "red",
+      "kana": "あか",
+      "kanji": null,
+      "romanji": "aka",
+      "tags": [
+        "colour"
+      ],
+      "module": "Hirigana 1",
+      "lesson": 5
+    },
+    {
+      "id": 10,
+      "english": "white",
+      "kana": "しろ",
+      "kanji": null,
+      "romanji": "shiro",
+      "tags": [
+        "colour"
+      ],
+      "module": "Hirigana 1",
+      "lesson": 5
+    },
+    {
+      "id": 11,
+      "english": "blue",
+      "kana": "あお",
+      "kanji": null,
+      "romanji": "ao",
+      "tags": [
+        "colour"
+      ],
+      "module": "Hirigana 1",
+      "lesson": 5
+    },
+    {
+      "id": 12,
+      "english": "night",
+      "kana": "よる",
+      "kanji": null,
+      "romanji": "yoru",
+      "tags": [
+        "time"
+      ],
+      "module": "Hirigana 2",
+      "lesson": 1
+    },
+    {
+      "id": 13,
+      "english": "read",
+      "kana": "よむ",
+      "kanji": null,
+      "romanji": "yomu",
+      "tags": [
+        "verb_pleasure"
+      ],
+      "module": "Hirigana 2",
+      "lesson": 1
+    },
+    {
+      "id": 14,
+      "english": "vegetables",
+      "kana": "やさい",
+      "kanji": null,
+      "romanji": "yasai",
+      "tags": [
+        "food"
+      ],
+      "module": "Hirigana 2",
+      "lesson": 1
+    },
+    {
+      "id": 15,
+      "english": "alcohol",
+      "kana": "おさけ",
+      "kanji": null,
+      "romanji": "osake",
+      "tags": [
+        "drink"
+      ],
+      "module": "Hirigana 2",
+      "lesson": 1
+    },
+    {
+      "id": 16,
+      "english": "wear",
+      "kana": "きる",
+      "kanji": null,
+      "romanji": "kiru",
+      "tags": [
+        "verb_energy"
+      ],
+      "module": "Hirigana 2",
+      "lesson": 1
+    },
+    {
+      "id": 17,
+      "english": "drink",
+      "kana": "のむ",
+      "kanji": null,
+      "romanji": "nomu",
+      "tags": [
+        "verb_hunger"
+      ],
+      "module": "Hirigana 2",
+      "lesson": 1
+    },
+    {
+      "id": 18,
+      "english": "like",
+      "kana": "すき",
+      "kanji": null,
+      "romanji": "suki",
+      "tags": [
+        "verb_pleasure"
+      ],
+      "module": "Hirigana 2",
+      "lesson": 3
+    },
+    {
+      "id": 19,
+      "english": "dirty",
+      "kana": "きたない",
+      "kanji": null,
+      "romanji": "kitanai",
+      "tags": [
+        "verb_hygiene"
+      ],
+      "module": "Hirigana 2",
+      "lesson": 4
+    },
+    {
+      "id": 20,
+      "english": "want",
+      "kana": "ほしい",
+      "kanji": null,
+      "romanji": "hoshii",
+      "tags": [
+        "basic"
+      ],
+      "module": "Hirigana 2",
+      "lesson": 4
+    },
+    {
+      "id": 21,
+      "english": "sweet",
+      "kana": "あまい",
+      "kanji": null,
+      "romanji": "amai",
+      "tags": [
+        "adjective"
+      ],
+      "module": "Hirigana 2",
+      "lesson": 4
+    },
+    {
+      "id": 22,
+      "english": "I",
+      "kana": "わたし",
+      "kanji": null,
+      "romanji": "watashi",
+      "tags": [
+        "basic"
+      ],
+      "module": "Hirigana 2",
+      "lesson": 5
+    },
+    {
+      "id": 23,
+      "english": "hello",
+      "kana": "こんにちは",
+      "kanji": null,
+      "romanji": "konnichiha",
+      "tags": [
+        "greeting"
+      ],
+      "module": "Hirigana 2",
+      "lesson": 5
+    },
+    {
+      "id": 24,
+      "english": "goodbye",
+      "kana": "さようなら",
+      "kanji": null,
+      "romanji": "sayounara",
+      "tags": [
+        "greeting"
+      ],
+      "module": "Hirigana 2",
+      "lesson": 5
+    },
+    {
+      "id": 25,
+      "english": "cat",
+      "kana": "ねこ",
+      "kanji": null,
+      "romanji": "neko",
+      "tags": [
+        "animal"
+      ],
+      "module": "Hirigana 3",
+      "lesson": 1
+    },
+    {
+      "id": 26,
+      "english": "dog",
+      "kana": "いぬ",
+      "kanji": null,
+      "romanji": "inu",
+      "tags": [
+        "animal"
+      ],
+      "module": "Hirigana 3",
+      "lesson": 1
+    },
+    {
+      "id": 27,
+      "english": "bird",
+      "kana": "とり",
+      "kanji": null,
+      "romanji": "tori",
+      "tags": [
+        "animal"
+      ],
+      "module": "Hirigana 3",
+      "lesson": 1
+    },
+    {
+      "id": 28,
+      "english": "eye",
+      "kana": "め",
+      "kanji": null,
+      "romanji": "me",
+      "tags": [
+        "body"
+      ],
+      "module": "Hirigana 3",
+      "lesson": 2
+    },
+    {
+      "id": 29,
+      "english": "back",
+      "kana": "せなか",
+      "kanji": null,
+      "romanji": "senaka",
+      "tags": [
+        "body"
+      ],
+      "module": "Hirigana 3",
+      "lesson": 2
+    },
+    {
+      "id": 30,
+      "english": "ear",
+      "kana": "みみ",
+      "kanji": null,
+      "romanji": "mimi",
+      "tags": [
+        "body"
+      ],
+      "module": "Hirigana 3",
+      "lesson": 2
+    },
+    {
+      "id": 31,
+      "english": "winter",
+      "kana": "ふゆ",
+      "kanji": null,
+      "romanji": "fuyu",
+      "tags": [
+        "weather"
+      ],
+      "module": "Hirigana 3",
+      "lesson": 3
+    },
+    {
+      "id": 32,
+      "english": "summer",
+      "kana": "なつ",
+      "kanji": null,
+      "romanji": "natsu",
+      "tags": [
+        "weather"
+      ],
+      "module": "Hirigana 3",
+      "lesson": 3
+    },
+    {
+      "id": 33,
+      "english": "cloudy",
+      "kana": "くもり",
+      "kanji": null,
+      "romanji": "kumori",
+      "tags": [
+        "weather"
+      ],
+      "module": "Hirigana 3",
+      "lesson": 4
+    },
+    {
+      "id": 34,
+      "english": "sunny",
+      "kana": "はれ",
+      "kanji": null,
+      "romanji": "hare",
+      "tags": [
+        "weather"
+      ],
+      "module": "Hirigana 3",
+      "lesson": 4
+    },
+    {
+      "id": 35,
+      "english": "daytime",
+      "kana": "ひる",
+      "kanji": null,
+      "romanji": "hiru",
+      "tags": [
+        "weather"
+      ],
+      "module": "Hirigana 3",
+      "lesson": 4
+    },
+    {
+      "id": 36,
+      "english": "house",
+      "kana": "いえ",
+      "kanji": null,
+      "romanji": "ie",
+      "tags": [
+        "domestic"
+      ],
+      "module": "Hirigana 3",
+      "lesson": 4
+    },
+    {
+      "id": 37,
+      "english": "room",
+      "kana": "へや",
+      "kanji": null,
+      "romanji": "heya",
+      "tags": [
+        "domestic"
+      ],
+      "module": "Hirigana 3",
+      "lesson": 5
+    },
+    {
+      "id": 38,
+      "english": "outside",
+      "kana": "そと",
+      "kanji": "外",
+      "romanji": "soto",
+      "tags": [
+        "position"
+      ],
+      "module": "Hirigana 3",
+      "lesson": 5
+    },
+    {
+      "id": 39,
+      "english": "bank",
+      "kana": "ぎんこう",
+      "kanji": null,
+      "romanji": "ginkou",
+      "tags": [
+        "place"
+      ],
+      "module": "Hirigana 4",
+      "lesson": 1
+    },
+    {
+      "id": 40,
+      "english": "wind",
+      "kana": "かぜ",
+      "kanji": null,
+      "romanji": "kaze",
+      "tags": [
+        "weather"
+      ],
+      "module": "Hirigana 4",
+      "lesson": 2
+    },
+    {
+      "id": 41,
+      "english": "map",
+      "kana": "ちず",
+      "kanji": null,
+      "romanji": "chizu",
+      "tags": [
+        "object"
+      ],
+      "module": "Hirigana 4",
+      "lesson": 2
+    },
+    {
+      "id": 42,
+      "english": "fruit",
+      "kana": "くだもの",
+      "kanji": null,
+      "romanji": "kudamono",
+      "tags": [
+        "food"
+      ],
+      "module": "Hirigana 4",
+      "lesson": 4
+    },
+    {
+      "id": 43,
+      "english": "telephone",
+      "kana": "でんわ",
+      "kanji": null,
+      "romanji": "denwa",
+      "tags": [
+        "object"
+      ],
+      "module": "Hirigana 4",
+      "lesson": 4
+    },
+    {
+      "id": 44,
+      "english": "bag",
+      "kana": "かばん",
+      "kanji": null,
+      "romanji": "kaban",
+      "tags": [
+        "object"
+      ],
+      "module": "Hirigana 4",
+      "lesson": 4
+    },
+    {
+      "id": 45,
+      "english": "pencil",
+      "kana": "えんぴつ",
+      "kanji": null,
+      "romanji": "enpitsu",
+      "tags": [
+        "object"
+      ],
+      "module": "Hirigana 4",
+      "lesson": 5
+    },
+    {
+      "id": 46,
+      "english": "today",
+      "kana": "きょう",
+      "kanji": "今日",
+      "romanji": "kyou",
+      "tags": [
+        "time"
+      ],
+      "module": "Hirigana 4",
+      "lesson": 6
+    },
+    {
+      "id": 47,
+      "english": "tea",
+      "kana": "おちゃ",
+      "kanji": null,
+      "romanji": "ocha",
+      "tags": [
+        "drink"
+      ],
+      "module": "Hirigana 4",
+      "lesson": 6
+    },
+    {
+      "id": 48,
+      "english": "nine",
+      "kana": "きゅう",
+      "kanji": null,
+      "romanji": "kyuu",
+      "tags": [
+        "number"
+      ],
+      "module": "Hirigana 4",
+      "lesson": 6
+    },
+    {
+      "id": 49,
+      "english": "school",
+      "kana": "がっこう",
+      "kanji": "学校",
+      "romanji": "gakkou",
+      "tags": [
+        "place"
+      ],
+      "module": "Hirigana 4",
+      "lesson": 7
+    },
+    {
+      "id": 50,
+      "english": "person",
+      "kana": "じん",
+      "kanji": "人",
+      "romanji": "jin",
+      "tags": [
+        "person"
+      ],
+      "module": "Intro",
+      "lesson": 3
+    },
+    {
+      "id": 51,
+      "english": "nice to meet you",
+      "kana": "はじめまして",
+      "kanji": null,
+      "romanji": "hajimemashite",
+      "tags": [
+        "greeting"
+      ],
+      "module": "Intro",
+      "lesson": 3
+    },
+    {
+      "id": 52,
+      "english": "from",
+      "kana": "しゅっしん",
+      "kanji": null,
+      "romanji": "shusshin",
+      "tags": [
+        "basic"
+      ],
+      "module": "Intro",
+      "lesson": 3
+    },
+    {
+      "id": 53,
+      "english": "china",
+      "kana": "ちゅうごく",
+      "kanji": "中国",
+      "romanji": "chuugoku",
+      "tags": [
+        "country"
+      ],
+      "module": "Intro",
+      "lesson": 4
+    },
+    {
+      "id": 54,
+      "english": "japan",
+      "kana": "にほん",
+      "kanji": "にほｎ",
+      "romanji": "nihon",
+      "tags": [
+        "country"
+      ],
+      "module": "Intro",
+      "lesson": 4
+    },
+    {
+      "id": 55,
+      "english": "book",
+      "kana": "ほん",
+      "kanji": "本",
+      "romanji": "hon",
+      "tags": [
+        "object"
+      ],
+      "module": "Intro",
+      "lesson": 4
+    },
+    {
+      "id": 56,
+      "english": "called",
+      "kana": "といいます",
+      "kanji": null,
+      "romanji": "toiimasu",
+      "tags": [
+        "basic"
+      ],
+      "module": "Intro",
+      "lesson": 5
+    },
+    {
+      "id": 57,
+      "english": "teacher",
+      "kana": "せんせい",
+      "kanji": "先生",
+      "romanji": "sensei",
+      "tags": [
+        "person"
+      ],
+      "module": "Intro 2",
+      "lesson": 2
+    },
+    {
+      "id": 58,
+      "english": "student",
+      "kana": "がくせい",
+      "kanji": "学生",
+      "romanji": "gakusei",
+      "tags": [
+        "person"
+      ],
+      "module": "Intro 2",
+      "lesson": 2
+    },
+    {
+      "id": 59,
+      "english": "english",
+      "kana": "えいご",
+      "kanji": "英語",
+      "romanji": "eigo",
+      "tags": [
+        "basic"
+      ],
+      "module": "Intro 2",
+      "lesson": 4
+    },
+    {
+      "id": 60,
+      "english": "speak",
+      "kana": "はなせます",
+      "kanji": null,
+      "romanji": "hanasemasu",
+      "tags": [
+        "verb"
+      ],
+      "module": "Intro 2",
+      "lesson": 4
+    },
+    {
+      "id": 61,
+      "english": "name",
+      "kana": "なまえ",
+      "kanji": "名前",
+      "romanji": "namae",
+      "tags": [
+        "basic"
+      ],
+      "module": "Intro 2",
+      "lesson": 5
+    },
+    {
+      "id": 62,
+      "english": "what",
+      "kana": "なに",
+      "kanji": "何",
+      "romanji": "nani",
+      "tags": [
+        "question"
+      ],
+      "module": "Intro 2",
+      "lesson": 5
+    },
+    {
+      "id": 63,
+      "english": "of course",
+      "kana": "もちろん",
+      "kanji": null,
+      "romanji": "mochiron",
+      "tags": [
+        "saying"
+      ],
+      "module": "Intro 2",
+      "lesson": 5
+    },
+    {
+      "id": 64,
+      "english": "fine",
+      "kana": "げんき",
+      "kanji": "元気",
+      "romanji": "genki",
+      "tags": [
+        "greeting"
+      ],
+      "module": "Intro 2",
+      "lesson": 5
+    },
+    {
+      "id": 65,
+      "english": "please",
+      "kana": "どうも",
+      "kanji": null,
+      "romanji": "doumo",
+      "tags": [
+        "greeting"
+      ],
+      "module": "Greetings",
+      "lesson": 1
+    },
+    {
+      "id": 66,
+      "english": "sorry",
+      "kana": "ごめんなさい",
+      "kanji": null,
+      "romanji": "gomennasai",
+      "tags": [
+        "greeting"
+      ],
+      "module": "Greetings",
+      "lesson": 1
+    },
+    {
+      "id": 67,
+      "english": "thank you",
+      "kana": "ありがとう",
+      "kanji": null,
+      "romanji": "arigatou",
+      "tags": [
+        "greeting"
+      ],
+      "module": "Greetings",
+      "lesson": 1
+    },
+    {
+      "id": 68,
+      "english": "good night",
+      "kana": "おやすみなさい",
+      "kanji": null,
+      "romanji": "oyasuminasai",
+      "tags": [
+        "greeting"
+      ],
+      "module": "Greetings",
+      "lesson": 2
+    },
+    {
+      "id": 69,
+      "english": "nice to meet you",
+      "kana": "よろしく",
+      "kanji": null,
+      "romanji": "yoroshiku",
+      "tags": [
+        "greeting"
+      ],
+      "module": "Greetings",
+      "lesson": 2
+    },
+    {
+      "id": 70,
+      "english": "sorry",
+      "kana": "すみません",
+      "kanji": null,
+      "romanji": "sumimasen",
+      "tags": [
+        "greeting"
+      ],
+      "module": "Greetings",
+      "lesson": 2
+    },
+    {
+      "id": 71,
+      "english": "please",
+      "kana": "おねがいします",
+      "kanji": null,
+      "romanji": "onegaishimasu",
+      "tags": [
+        "greeting"
+      ],
+      "module": "Greetings",
+      "lesson": 2
+    },
+    {
+      "id": 72,
+      "english": "water",
+      "kana": "みず",
+      "kanji": "水",
+      "romanji": "mizu",
+      "tags": [
+        "drink"
+      ],
+      "module": "Food 1",
+      "lesson": 1
+    },
+    {
+      "id": 73,
+      "english": "that",
+      "kana": "あれ",
+      "kanji": null,
+      "romanji": "are",
+      "tags": [
+        "position"
+      ],
+      "module": "Food 1",
+      "lesson": 1
+    },
+    {
+      "id": 74,
+      "english": "that",
+      "kana": "それ",
+      "kanji": null,
+      "romanji": "sore",
+      "tags": [
+        "position"
+      ],
+      "module": "Food 1",
+      "lesson": 1
+    },
+    {
+      "id": 75,
+      "english": "this",
+      "kana": "これ",
+      "kanji": null,
+      "romanji": "kore",
+      "tags": [
+        "position"
+      ],
+      "module": "Food 1",
+      "lesson": 1
+    },
+    {
+      "id": 76,
+      "english": "please",
+      "kana": "ください",
+      "kanji": null,
+      "romanji": "kudasai",
+      "tags": [
+        "greeting"
+      ],
+      "module": "Food 1",
+      "lesson": 1
+    },
+    {
+      "id": 77,
+      "english": "eat",
+      "kana": "たべ",
+      "kanji": "食べ",
+      "romanji": "tabe",
+      "tags": [
+        "verb_hunger"
+      ],
+      "module": "Food 1",
+      "lesson": 1
+    },
+    {
+      "id": 78,
+      "english": "rice",
+      "kana": "ごはん",
+      "kanji": null,
+      "romanji": "gohan",
+      "tags": [
+        "food"
+      ],
+      "module": "Food 1",
+      "lesson": 1
+    },
+    {
+      "id": 79,
+      "english": "which",
+      "kana": "どれ",
+      "kanji": null,
+      "romanji": "dore",
+      "tags": [
+        "question"
+      ],
+      "module": "Food 1",
+      "lesson": 2
+    },
+    {
+      "id": 80,
+      "english": "fish",
+      "kana": "さかな",
+      "kanji": null,
+      "romanji": "sakana",
+      "tags": [
+        "food"
+      ],
+      "module": "Food 1",
+      "lesson": 3
+    },
+    {
+      "id": 81,
+      "english": "bread",
+      "kana": "パン",
+      "kanji": null,
+      "romanji": "pan",
+      "tags": [
+        "food"
+      ],
+      "module": "Food 1",
+      "lesson": 3
+    },
+    {
+      "id": 82,
+      "english": "meat",
+      "kana": "にく",
+      "kanji": null,
+      "romanji": "niku",
+      "tags": [
+        "food"
+      ],
+      "module": "Food 1",
+      "lesson": 3
+    },
+    {
+      "id": 83,
+      "english": "thank you for the meal",
+      "kana": "ごちそうさまでした",
+      "kanji": null,
+      "romanji": "gochisousamadeshita",
+      "tags": [
+        "greeting"
+      ],
+      "module": "Food 1",
+      "lesson": 3
+    },
+    {
+      "id": 84,
+      "english": "lets eat",
+      "kana": "いただきます",
+      "kanji": null,
+      "romanji": "itadakimasu",
+      "tags": [
+        "greeting"
+      ],
+      "module": "Food 1",
+      "lesson": 3
+    },
+    {
+      "id": 85,
+      "english": "well then",
+      "kana": "じゃあ",
+      "kanji": null,
+      "romanji": "jaa",
+      "tags": [
+        "saying"
+      ],
+      "module": "Food 1",
+      "lesson": 3
+    },
+    {
+      "id": 86,
+      "english": "hour",
+      "kana": "じ",
+      "kanji": "時",
+      "romanji": "ji",
+      "tags": [
+        "time"
+      ],
+      "module": "Time 1",
+      "lesson": 2
+    },
+    {
+      "id": 87,
+      "english": "minute",
+      "kana": "ふん",
+      "kanji": "分",
+      "romanji": "fun",
+      "tags": [
+        "time"
+      ],
+      "module": "Time 1",
+      "lesson": 3
+    },
+    {
+      "id": 88,
+      "english": "now",
+      "kana": "いま",
+      "kanji": "今",
+      "romanji": "ima",
+      "tags": [
+        "time"
+      ],
+      "module": "Time 1",
+      "lesson": 3
+    },
+    {
+      "id": 89,
+      "english": "seven",
+      "kana": "しち",
+      "kanji": "七",
+      "romanji": "shichi",
+      "tags": [
+        "number"
+      ],
+      "module": "Time 2",
+      "lesson": 1
+    },
+    {
+      "id": 90,
+      "english": "eight",
+      "kana": "はち",
+      "kanji": "八",
+      "romanji": "hachi",
+      "tags": [
+        "number"
+      ],
+      "module": "Time 2",
+      "lesson": 1
+    },
+    {
+      "id": 91,
+      "english": "ten",
+      "kana": "じゅう",
+      "kanji": "十",
+      "romanji": "juu",
+      "tags": [
+        "number_big"
+      ],
+      "module": "Time 2",
+      "lesson": 3
+    },
+    {
+      "id": 92,
+      "english": "half",
+      "kana": "はん",
+      "kanji": "半",
+      "romanji": "han",
+      "tags": [
+        "number_big"
+      ],
+      "module": "Time 2",
+      "lesson": 3
+    },
+    {
+      "id": 93,
+      "english": "go",
+      "kana": "いき",
+      "kanji": "行き",
+      "romanji": "iki",
+      "tags": [
+        "verb"
+      ],
+      "module": "Time 3",
+      "lesson": 1
+    },
+    {
+      "id": 94,
+      "english": "office",
+      "kana": "かいしゃ",
+      "kanji": null,
+      "romanji": "kaisha",
+      "tags": [
+        "place"
+      ],
+      "module": "Time 3",
+      "lesson": 1
+    },
+    {
+      "id": 95,
+      "english": "around",
+      "kana": "ごろ",
+      "kanji": null,
+      "romanji": "goro",
+      "tags": [
+        "time"
+      ],
+      "module": "Time 3",
+      "lesson": 1
+    },
+    {
+      "id": 96,
+      "english": "am",
+      "kana": "ごぜん",
+      "kanji": "午前",
+      "romanji": "gozen",
+      "tags": [
+        "time"
+      ],
+      "module": "Time 3",
+      "lesson": 3
+    },
+    {
+      "id": 97,
+      "english": "pm",
+      "kana": "ごご",
+      "kanji": "午後",
+      "romanji": "gogo",
+      "tags": [
+        "time"
+      ],
+      "module": "Time 3",
+      "lesson": 2
+    },
+    {
+      "id": 98,
+      "english": "wake up",
+      "kana": "おきます",
+      "kanji": null,
+      "romanji": "okimasu",
+      "tags": [
+        "verb_energy"
+      ],
+      "module": "Time 3",
+      "lesson": 2
+    },
+    {
+      "id": 99,
+      "english": "sleep",
+      "kana": "ねます",
+      "kanji": null,
+      "romanji": "nemasu",
+      "tags": [
+        "verb_energy"
+      ],
+      "module": "Time 3",
+      "lesson": 2
+    },
+    {
+      "id": 100,
+      "english": "midnight",
+      "kana": "ごぜんれい",
+      "kanji": null,
+      "romanji": "gozenrei",
+      "tags": [
+        "time"
+      ],
+      "module": "Time 3",
+      "lesson": 2
+    },
+    {
+      "id": 101,
+      "english": "toilet",
+      "kana": "トイレ",
+      "kanji": null,
+      "romanji": "toire",
+      "tags": [
+        "hygiene"
+      ],
+      "module": "Home",
+      "lesson": 1
+    },
+    {
+      "id": 102,
+      "english": "pet",
+      "kana": "ペット",
+      "kanji": null,
+      "romanji": "petto",
+      "tags": [
+        "person"
+      ],
+      "module": "Home",
+      "lesson": 1
+    },
+    {
+      "id": 103,
+      "english": "pool",
+      "kana": "プール",
+      "kanji": null,
+      "romanji": "puru",
+      "tags": [
+        "place"
+      ],
+      "module": "Home",
+      "lesson": 2
+    },
+    {
+      "id": 104,
+      "english": "table",
+      "kana": "テーブル",
+      "kanji": null,
+      "romanji": "teburu",
+      "tags": [
+        "object"
+      ],
+      "module": "Home",
+      "lesson": 2
+    },
+    {
+      "id": 105,
+      "english": "bathtub",
+      "kana": "おふろ",
+      "kanji": null,
+      "romanji": "ofuro",
+      "tags": [
+        "hygiene"
+      ],
+      "module": "Home",
+      "lesson": 3
+    },
+    {
+      "id": 106,
+      "english": "kitchen",
+      "kana": "だいどころ",
+      "kanji": null,
+      "romanji": "daidokoro",
+      "tags": [
+        "place"
+      ],
+      "module": "Home",
+      "lesson": 3
+    },
+    {
+      "id": 107,
+      "english": "window",
+      "kana": "まど",
+      "kanji": null,
+      "romanji": "mado",
+      "tags": [
+        "object"
+      ],
+      "module": "Home",
+      "lesson": 4
+    },
+    {
+      "id": 108,
+      "english": "home",
+      "kana": "いえ",
+      "kanji": null,
+      "romanji": "ie",
+      "tags": [
+        "place"
+      ],
+      "module": "Home",
+      "lesson": 4
+    },
+    {
+      "id": 109,
+      "english": "yard",
+      "kana": "にわ",
+      "kanji": null,
+      "romanji": "niwa",
+      "tags": [
+        "place"
+      ],
+      "module": "Home",
+      "lesson": 4
+    },
+    {
+      "id": 110,
+      "english": "how old",
+      "kana": "いくつ",
+      "kanji": null,
+      "romanji": "ikutsu",
+      "tags": [
+        "question"
+      ],
+      "module": "Home",
+      "lesson": 6
+    },
+    {
+      "id": 111,
+      "english": "desk",
+      "kana": "つくえ",
+      "kanji": null,
+      "romanji": "tsukue",
+      "tags": [
+        "object"
+      ],
+      "module": "Home",
+      "lesson": 6
+    },
+    {
+      "id": 112,
+      "english": "chair",
+      "kana": "いす",
+      "kanji": null,
+      "romanji": "isu",
+      "tags": [
+        "object"
+      ],
+      "module": "Home",
+      "lesson": 6
+    },
+    {
+      "id": 113,
+      "english": "how many",
+      "kana": "いくつ",
+      "kanji": null,
+      "romanji": "ikutsu",
+      "tags": [
+        "question"
+      ],
+      "module": "Home",
+      "lesson": 6
+    },
+    {
+      "id": 114,
+      "english": "live",
+      "kana": "すんでいます",
+      "kanji": null,
+      "romanji": "sundeimasu",
+      "tags": [
+        "basic"
+      ],
+      "module": "Intro 3",
+      "lesson": 1
+    },
+    {
+      "id": 115,
+      "english": "foreigner",
+      "kana": "がいこくじん",
+      "kanji": "外国人",
+      "romanji": "gaikokujin",
+      "tags": [
+        "person"
+      ],
+      "module": "Intro 3",
+      "lesson": 2
+    },
+    {
+      "id": 116,
+      "english": "not right",
+      "kana": "ちがい",
+      "kanji": null,
+      "romanji": "chigai",
+      "tags": [
+        "saying"
+      ],
+      "module": "Intro 3",
+      "lesson": 2
+    },
+    {
+      "id": 117,
+      "english": "year",
+      "kana": "ねん",
+      "kanji": "年",
+      "romanji": "nen",
+      "tags": [
+        "time"
+      ],
+      "module": "Intro 3",
+      "lesson": 3
+    },
+    {
+      "id": 118,
+      "english": "middle school student",
+      "kana": "ちゅうがくせい",
+      "kanji": "中学生",
+      "romanji": "chuugakusei",
+      "tags": [
+        "person"
+      ],
+      "module": "Intro 3",
+      "lesson": 3
+    },
+    {
+      "id": 119,
+      "english": "high school student",
+      "kana": "こうこうせい",
+      "kanji": "高校生",
+      "romanji": "koukousei",
+      "tags": [
+        "person"
+      ],
+      "module": "Intro 3",
+      "lesson": 3
+    },
+    {
+      "id": 120,
+      "english": "College student",
+      "kana": "だいがくせい",
+      "kanji": "大学生",
+      "romanji": "daigakusei",
+      "tags": [
+        "person"
+      ],
+      "module": "Intro 3",
+      "lesson": 3
+    },
+    {
+      "id": 121,
+      "english": "elementary school student",
+      "kana": "しょうがくせい",
+      "kanji": "小学生",
+      "romanji": "shougakusei",
+      "tags": [
+        "person"
+      ],
+      "module": "Intro 3",
+      "lesson": 3
+    },
+    {
+      "id": 122,
+      "english": "programmer",
+      "kana": "プログラマー",
+      "kanji": null,
+      "romanji": "purogurama",
+      "tags": [
+        "person"
+      ],
+      "module": "Other",
+      "lesson": 1
+    },
+    {
+      "id": 123,
+      "english": "nine",
+      "kana": "く",
+      "kanji": "九",
+      "romanji": "ku",
+      "tags": [
+        "number"
+      ],
+      "module": "Time 2",
+      "lesson": 1
+    },
+    {
+      "id": 124,
+      "english": "his",
+      "kana": "かれ",
+      "kanji": null,
+      "romanji": "kare",
+      "tags": [
+        "person"
+      ],
+      "module": "Family",
+      "lesson": 2
+    },
+    {
+      "id": 125,
+      "english": "older brother",
+      "kana": "おにいさん",
+      "kanji": null,
+      "romanji": "oniisan",
+      "tags": [
+        "person"
+      ],
+      "module": "Family",
+      "lesson": 2
+    },
+    {
+      "id": 126,
+      "english": "her",
+      "kana": "かのじょ",
+      "kanji": null,
+      "romanji": "kanojo",
+      "tags": [
+        "person"
+      ],
+      "module": "Family",
+      "lesson": 2
+    },
+    {
+      "id": 127,
+      "english": "younger sister",
+      "kana": "いもうと",
+      "kanji": null,
+      "romanji": "imouto",
+      "tags": [
+        "person"
+      ],
+      "module": "Family",
+      "lesson": 2
+    },
+    {
+      "id": 128,
+      "english": "younger brother",
+      "kana": "おとうと",
+      "kanji": null,
+      "romanji": "otouto",
+      "tags": [
+        "person"
+      ],
+      "module": "Family",
+      "lesson": 2
+    },
+    {
+      "id": 129,
+      "english": "they",
+      "kana": "かれら",
+      "kanji": null,
+      "romanji": "karera",
+      "tags": [
+        "person"
+      ],
+      "module": "Family",
+      "lesson": 2
+    },
+    {
+      "id": 130,
+      "english": "we",
+      "kana": "わたしたち",
+      "kanji": null,
+      "romanji": "watashitachi",
+      "tags": [
+        "person"
+      ],
+      "module": "Family",
+      "lesson": 2
+    },
+    {
+      "id": 131,
+      "english": "sisters",
+      "kana": "しまい",
+      "kanji": null,
+      "romanji": "shimai",
+      "tags": [
+        "person"
+      ],
+      "module": "Family",
+      "lesson": 2
+    },
+    {
+      "id": 132,
+      "english": "siblings",
+      "kana": "きょうだい",
+      "kanji": null,
+      "romanji": "kyoudai",
+      "tags": [
+        "person"
+      ],
+      "module": "Family",
+      "lesson": 2
+    },
+    {
+      "id": 133,
+      "english": "they",
+      "kana": "かのじょたち",
+      "kanji": null,
+      "romanji": "kanojotachi",
+      "tags": [
+        "person"
+      ],
+      "module": "Family",
+      "lesson": 2
+    },
+    {
+      "id": 134,
+      "english": "grader",
+      "kana": "ねんせい",
+      "kanji": "年生",
+      "romanji": "nensei",
+      "tags": [
+        "person_adjective"
+      ],
+      "module": "Family",
+      "lesson": 2
+    },
+    {
+      "id": 135,
+      "english": "father",
+      "kana": "ちち",
+      "kanji": "父",
+      "romanji": "chichi",
+      "tags": [
+        "person"
+      ],
+      "module": "Family",
+      "lesson": 3
+    },
+    {
+      "id": 136,
+      "english": "mother",
+      "kana": "はは",
+      "kanji": "母",
+      "romanji": "haha",
+      "tags": [
+        "person"
+      ],
+      "module": "Family",
+      "lesson": 3
+    },
+    {
+      "id": 137,
+      "english": "children",
+      "kana": "こども",
+      "kanji": "子ども",
+      "romanji": "kodomo",
+      "tags": [
+        "person"
+      ],
+      "module": "Family",
+      "lesson": 3
+    },
+    {
+      "id": 138,
+      "english": "who",
+      "kana": "だれ",
+      "kanji": null,
+      "romanji": "dare",
+      "tags": [
+        "question"
+      ],
+      "module": "Family",
+      "lesson": 3
+    },
+    {
+      "id": 139,
+      "english": "parents",
+      "kana": "りょうしん",
+      "kanji": null,
+      "romanji": "ryoushin",
+      "tags": [
+        "person"
+      ],
+      "module": "Family",
+      "lesson": 3
+    },
+    {
+      "id": 140,
+      "english": "family",
+      "kana": "かぞく",
+      "kanji": null,
+      "romanji": "kazoku",
+      "tags": [
+        "person"
+      ],
+      "module": "Family",
+      "lesson": 4
+    },
+    {
+      "id": 141,
+      "english": "take care",
+      "kana": "いってらっしゃい",
+      "kanji": null,
+      "romanji": "itterasshai",
+      "tags": [
+        "greeting"
+      ],
+      "module": "Family",
+      "lesson": 4
+    },
+    {
+      "id": 142,
+      "english": "im home",
+      "kana": "ただいま",
+      "kanji": null,
+      "romanji": "tadaima",
+      "tags": [
+        "greeting"
+      ],
+      "module": "Family",
+      "lesson": 4
+    },
+    {
+      "id": 143,
+      "english": "im leaving",
+      "kana": "いってきます",
+      "kanji": "行ってきます",
+      "romanji": "ittekimasu",
+      "tags": [
+        "verb"
+      ],
+      "module": "Family",
+      "lesson": 4
+    },
+    {
+      "id": 144,
+      "english": "welcome back",
+      "kana": "おかえりなさい",
+      "kanji": null,
+      "romanji": "okaerinasai",
+      "tags": [
+        "greeting"
+      ],
+      "module": "Family",
+      "lesson": 4
+    },
+    {
+      "id": 145,
+      "english": "menu",
+      "kana": "メニュー",
+      "kanji": null,
+      "romanji": "menyu",
+      "tags": [
+        "object"
+      ],
+      "module": "Restaurant",
+      "lesson": 1
+    },
+    {
+      "id": 146,
+      "english": "restaurant",
+      "kana": "レストラン",
+      "kanji": null,
+      "romanji": "resutoran",
+      "tags": [
+        "place"
+      ],
+      "module": "Restaurant",
+      "lesson": 1
+    },
+    {
+      "id": 147,
+      "english": "dinner",
+      "kana": "ばんごはん",
+      "kanji": null,
+      "romanji": "bangohan",
+      "tags": [
+        "food"
+      ],
+      "module": "Restaurant",
+      "lesson": 1
+    },
+    {
+      "id": 148,
+      "english": "lunch",
+      "kana": "ひるごはん",
+      "kanji": null,
+      "romanji": "hirugohan",
+      "tags": [
+        "food"
+      ],
+      "module": "Restaurant",
+      "lesson": 1
+    },
+    {
+      "id": 149,
+      "english": "1000",
+      "kana": "せん",
+      "kanji": "千",
+      "romanji": "sen",
+      "tags": [
+        "number_big"
+      ],
+      "module": "Restaurant",
+      "lesson": 2
+    },
+    {
+      "id": 150,
+      "english": "100",
+      "kana": "ひゃく",
+      "kanji": "百",
+      "romanji": "hyaku",
+      "tags": [
+        "number_big"
+      ],
+      "module": "Restaurant",
+      "lesson": 2
+    },
+    {
+      "id": 151,
+      "english": "10000",
+      "kana": "まん",
+      "kanji": "万",
+      "romanji": "man",
+      "tags": [
+        "number_big"
+      ],
+      "module": "Restaurant",
+      "lesson": 2
+    },
+    {
+      "id": 152,
+      "english": "how much",
+      "kana": "いくら",
+      "kanji": null,
+      "romanji": "ikura",
+      "tags": [
+        "question"
+      ],
+      "module": "Restaurant",
+      "lesson": 3
+    },
+    {
+      "id": 153,
+      "english": "breakfast",
+      "kana": "あさごはん",
+      "kanji": null,
+      "romanji": "asagohan",
+      "tags": [
+        "food"
+      ],
+      "module": "Restaurant",
+      "lesson": 3
+    },
+    {
+      "id": 154,
+      "english": "foreign exchange student",
+      "kana": "りゅうがくせい",
+      "kanji": "りゅうがく生",
+      "romanji": "ryuugakusei",
+      "tags": [
+        "person"
+      ],
+      "module": "Restaurant",
+      "lesson": 3
+    },
+    {
+      "id": 155,
+      "english": "which",
+      "kana": "どの",
+      "kanji": null,
+      "romanji": "dono",
+      "tags": [
+        "question"
+      ],
+      "module": "Restaurant",
+      "lesson": 4
+    },
+    {
+      "id": 156,
+      "english": "tastes bad",
+      "kana": "まずい",
+      "kanji": null,
+      "romanji": "mazui",
+      "tags": [
+        "adjectives"
+      ],
+      "module": "Restaurant",
+      "lesson": 4
+    },
+    {
+      "id": 157,
+      "english": "hot",
+      "kana": "あつい",
+      "kanji": null,
+      "romanji": "atsui",
+      "tags": [
+        "weather"
+      ],
+      "module": "Restaurant",
+      "lesson": 5
+    },
+    {
+      "id": 158,
+      "english": "cold",
+      "kana": "つめたい",
+      "kanji": null,
+      "romanji": "tsumetai",
+      "tags": [
+        "weather"
+      ],
+      "module": "Restaurant",
+      "lesson": 5
+    },
+    {
+      "id": 159,
+      "english": "dont like",
+      "kana": "すきじゃない",
+      "kanji": "好きじゃない",
+      "romanji": "sukijanai",
+      "tags": [
+        "verb_pleasure"
+      ],
+      "module": "Restaurant",
+      "lesson": 5
+    },
+    {
+      "id": 160,
+      "english": "cheap",
+      "kana": "やすい",
+      "kanji": null,
+      "romanji": "yasui",
+      "tags": [
+        "adjectives"
+      ],
+      "module": "Restaurant",
+      "lesson": 6
+    },
+    {
+      "id": 161,
+      "english": "expensive",
+      "kana": "たかい",
+      "kanji": "高い",
+      "romanji": "takai",
+      "tags": [
+        "adjectives"
+      ],
+      "module": "Restaurant",
+      "lesson": 6
+    },
+    {
+      "id": 162,
+      "english": "dont like",
+      "kana": "きらい",
+      "kanji": null,
+      "romanji": "kirai",
+      "tags": [
+        "adjectives"
+      ],
+      "module": "Restaurant",
+      "lesson": 6
+    },
+    {
+      "id": 163,
+      "english": "spicy",
+      "kana": "からい",
+      "kanji": null,
+      "romanji": "karai",
+      "tags": [
+        "adjectives"
+      ],
+      "module": "Restaurant",
+      "lesson": 6
+    },
+    {
+      "id": 164,
+      "english": "high",
+      "kana": "たかい",
+      "kanji": "高い",
+      "romanji": "takai",
+      "tags": [
+        "adjectives"
+      ],
+      "module": "Restaurant",
+      "lesson": 6
+    },
+    {
+      "id": 165,
+      "english": "buy",
+      "kana": "かいます",
+      "kanji": null,
+      "romanji": "kaimasu",
+      "tags": [
+        "verb"
+      ],
+      "module": "Activity 1",
+      "lesson": 1
+    },
+    {
+      "id": 166,
+      "english": "time",
+      "kana": "じかん",
+      "kanji": "時間",
+      "romanji": "jikan",
+      "tags": [
+        "time"
+      ],
+      "module": "Activity 1",
+      "lesson": 1
+    },
+    {
+      "id": 167,
+      "english": "come",
+      "kana": "きます",
+      "kanji": "来ます",
+      "romanji": "kimasu",
+      "tags": [
+        "verb"
+      ],
+      "module": "Activity 1",
+      "lesson": 1
+    },
+    {
+      "id": 168,
+      "english": "work",
+      "kana": "たらきます",
+      "kanji": null,
+      "romanji": "tarakimasu",
+      "tags": [
+        "verb"
+      ],
+      "module": "Activity 1",
+      "lesson": 1
+    },
+    {
+      "id": 169,
+      "english": "when",
+      "kana": "いつ",
+      "kanji": null,
+      "romanji": "itsu",
+      "tags": [
+        "question"
+      ],
+      "module": "Activity 1",
+      "lesson": 1
+    },
+    {
+      "id": 170,
+      "english": "to work",
+      "kana": "しごと",
+      "kanji": null,
+      "romanji": "shigoto",
+      "tags": [
+        "noun_verb"
+      ],
+      "module": "Activity 1",
+      "lesson": 2
+    },
+    {
+      "id": 171,
+      "english": "party",
+      "kana": "パーティー",
+      "kanji": null,
+      "romanji": "pate",
+      "tags": [
+        "noun_verb"
+      ],
+      "module": "Activity 1",
+      "lesson": 2
+    },
+    {
+      "id": 172,
+      "english": "study",
+      "kana": "べんきょう",
+      "kanji": null,
+      "romanji": "benkyou",
+      "tags": [
+        "noun_verb"
+      ],
+      "module": "Activity 1",
+      "lesson": 2
+    },
+    {
+      "id": 173,
+      "english": "do",
+      "kana": "します",
+      "kanji": null,
+      "romanji": "shimasu",
+      "tags": [
+        "noun_verb"
+      ],
+      "module": "Activity 1",
+      "lesson": 2
+    },
+    {
+      "id": 174,
+      "english": "not do",
+      "kana": "しません",
+      "kanji": null,
+      "romanji": "shimasen",
+      "tags": [
+        "noun_verb"
+      ],
+      "module": "Activity 1",
+      "lesson": 2
+    },
+    {
+      "id": 175,
+      "english": "tomorrow",
+      "kana": "あした",
+      "kanji": null,
+      "romanji": "ashita",
+      "tags": [
+        "time"
+      ],
+      "module": "Activity 1",
+      "lesson": 3
+    },
+    {
+      "id": 176,
+      "english": "day after tomorrow",
+      "kana": "あさって",
+      "kanji": null,
+      "romanji": "asatte",
+      "tags": [
+        "time"
+      ],
+      "module": "Activity 1",
+      "lesson": 3
+    },
+    {
+      "id": 177,
+      "english": "busy",
+      "kana": "いそがしい",
+      "kanji": null,
+      "romanji": "isogashii",
+      "tags": [
+        "time"
+      ],
+      "module": "Activity 1",
+      "lesson": 4
+    },
+    {
+      "id": 178,
+      "english": "friend",
+      "kana": "ともだち",
+      "kanji": "友だち",
+      "romanji": "tomodachi",
+      "tags": [
+        "family"
+      ],
+      "module": "Activity 1",
+      "lesson": 4
+    },
+    {
+      "id": 179,
+      "english": "Monday",
+      "kana": "げつようび",
+      "kanji": "月曜日",
+      "romanji": "getsuyoubi",
+      "tags": [
+        "time"
+      ],
+      "module": "Activity 1",
+      "lesson": 4
+    },
+    {
+      "id": 180,
+      "english": "Tuesday",
+      "kana": "かようび",
+      "kanji": "火曜日",
+      "romanji": "kayoubi",
+      "tags": [
+        "time"
+      ],
+      "module": "Activity 1",
+      "lesson": 4
+    },
+    {
+      "id": 181,
+      "english": "Wednesday",
+      "kana": "すいようび",
+      "kanji": "水曜日",
+      "romanji": "suiyoubi",
+      "tags": [
+        "time"
+      ],
+      "module": "Activity 1",
+      "lesson": 4
+    },
+    {
+      "id": 182,
+      "english": "Thursday",
+      "kana": "もくようび",
+      "kanji": "木曜部",
+      "romanji": "mokuyoubi",
+      "tags": [
+        "time"
+      ],
+      "module": "Activity 1",
+      "lesson": 4
+    },
+    {
+      "id": 183,
+      "english": "Friday",
+      "kana": "きにょうび",
+      "kanji": "来曜日",
+      "romanji": "kinyoubi",
+      "tags": [
+        "time"
+      ],
+      "module": "Activity 1",
+      "lesson": 4
+    },
+    {
+      "id": 184,
+      "english": "Saturday",
+      "kana": "どようび",
+      "kanji": "土曜日",
+      "romanji": "doyoubi",
+      "tags": [
+        "time"
+      ],
+      "module": "Activity 1",
+      "lesson": 4
+    },
+    {
+      "id": 185,
+      "english": "Sunday",
+      "kana": "にちようび",
+      "kanji": "日曜日",
+      "romanji": "nichiyoubi",
+      "tags": [
+        "time"
+      ],
+      "module": "Activity 1",
+      "lesson": 4
+    },
+    {
+      "id": 186,
+      "english": "weekend",
+      "kana": "しゅうまつ",
+      "kanji": "週まつ",
+      "romanji": "shuumatsu",
+      "tags": [
+        "time"
+      ],
+      "module": "Activity 1",
+      "lesson": 6
+    },
+    {
+      "id": 187,
+      "english": "came",
+      "kana": "きました",
+      "kanji": "来ました",
+      "romanji": "kimashita",
+      "tags": [
+        "verb_past"
+      ],
+      "module": "Activity 1",
+      "lesson": 6
+    },
+    {
+      "id": 188,
+      "english": "weekdays",
+      "kana": "へいじつ",
+      "kanji": null,
+      "romanji": "heijitsu",
+      "tags": [
+        "time"
+      ],
+      "module": "Activity 1",
+      "lesson": 6
+    },
+    {
+      "id": 189,
+      "english": "until",
+      "kana": "から",
+      "kanji": null,
+      "romanji": "kara",
+      "tags": [
+        "time"
+      ],
+      "module": "Activity 1",
+      "lesson": 6
+    },
+    {
+      "id": 190,
+      "english": "down",
+      "kana": "した",
+      "kanji": "下",
+      "romanji": "shita",
+      "tags": [
+        "direction"
+      ],
+      "module": "Position",
+      "lesson": 1
+    },
+    {
+      "id": 191,
+      "english": "Up",
+      "kana": "うえ",
+      "kanji": "上",
+      "romanji": "ue",
+      "tags": [
+        "direction"
+      ],
+      "module": "Position",
+      "lesson": 1
+    },
+    {
+      "id": 192,
+      "english": "left",
+      "kana": "ひだり",
+      "kanji": "左",
+      "romanji": "hidari",
+      "tags": [
+        "direction"
+      ],
+      "module": "Position",
+      "lesson": 1
+    },
+    {
+      "id": 193,
+      "english": "right",
+      "kana": "みぎ",
+      "kanji": "右",
+      "romanji": "migi",
+      "tags": [
+        "direction"
+      ],
+      "module": "Position",
+      "lesson": 1
+    },
+    {
+      "id": 194,
+      "english": "A lot",
+      "kana": "たくさん",
+      "kanji": null,
+      "romanji": "takusan",
+      "tags": [
+        "Amount"
+      ],
+      "module": "Position",
+      "lesson": 2
+    },
+    {
+      "id": 195,
+      "english": "A little",
+      "kana": "ちょっと",
+      "kanji": null,
+      "romanji": "chotto",
+      "tags": [
+        "Amount"
+      ],
+      "module": "Position",
+      "lesson": 2
+    },
+    {
+      "id": 196,
+      "english": "before",
+      "kana": "まえ",
+      "kanji": "前",
+      "romanji": "mae",
+      "tags": [
+        "direction"
+      ],
+      "module": "Position",
+      "lesson": 2
+    },
+    {
+      "id": 197,
+      "english": "In front of",
+      "kana": "のまえに",
+      "kanji": "の前に",
+      "romanji": "nomaeni",
+      "tags": [
+        "direction"
+      ],
+      "module": "Position",
+      "lesson": 2
+    },
+    {
+      "id": 198,
+      "english": "between",
+      "kana": "のまに",
+      "kanji": "の間に",
+      "romanji": "nomani",
+      "tags": [
+        "direction"
+      ],
+      "module": "Position",
+      "lesson": 2
+    },
+    {
+      "id": 199,
+      "english": "Next to",
+      "kana": "となり",
+      "kanji": null,
+      "romanji": "tonari",
+      "tags": [
+        "direction"
+      ],
+      "module": "Position",
+      "lesson": 2
+    },
+    {
+      "id": 200,
+      "english": "Behind",
+      "kana": "うしろに",
+      "kanji": "後ろに",
+      "romanji": "ushironi",
+      "tags": [
+        "direction"
+      ],
+      "module": "Position",
+      "lesson": 2
+    },
+    {
+      "id": 201,
+      "english": "Inside",
+      "kana": "なか",
+      "kanji": "中",
+      "romanji": "naka",
+      "tags": [
+        "direction"
+      ],
+      "module": "Position",
+      "lesson": 2
+    },
+    {
+      "id": 202,
+      "english": "bed",
+      "kana": "ベッド",
+      "kanji": null,
+      "romanji": "beddo",
+      "tags": [
+        "object"
+      ],
+      "module": "Position",
+      "lesson": 3
+    },
+    {
+      "id": 203,
+      "english": "small",
+      "kana": "ちさい",
+      "kanji": "小さい",
+      "romanji": "chisai",
+      "tags": [
+        "amount"
+      ],
+      "module": "Position",
+      "lesson": 3
+    },
+    {
+      "id": 204,
+      "english": "bookshelf",
+      "kana": "ほんだな",
+      "kanji": "本だな",
+      "romanji": "hondana",
+      "tags": [
+        "object"
+      ],
+      "module": "Position",
+      "lesson": 3
+    },
+    {
+      "id": 205,
+      "english": "Long",
+      "kana": "ながい",
+      "kanji": "長い",
+      "romanji": "nagai",
+      "tags": [
+        "adjective"
+      ],
+      "module": "Position",
+      "lesson": 3
+    },
+    {
+      "id": 206,
+      "english": "new",
+      "kana": "あたらしい",
+      "kanji": null,
+      "romanji": "atarashii",
+      "tags": [
+        "adjective"
+      ],
+      "module": "Position",
+      "lesson": 4
+    },
+    {
+      "id": 207,
+      "english": "low",
+      "kana": "ひくい",
+      "kanji": null,
+      "romanji": "hikui",
+      "tags": [
+        "adjective"
+      ],
+      "module": "Position",
+      "lesson": 4
+    },
+    {
+      "id": 208,
+      "english": "short",
+      "kana": "みじかい",
+      "kanji": null,
+      "romanji": "mijikai",
+      "tags": [
+        "adjective"
+      ],
+      "module": "Position",
+      "lesson": 4
+    },
+    {
+      "id": 209,
+      "english": "old",
+      "kana": "ふるい",
+      "kanji": null,
+      "romanji": "furui",
+      "tags": [
+        "adjective"
+      ],
+      "module": "Position",
+      "lesson": 4
+    },
+    {
+      "id": 210,
+      "english": "movie",
+      "kana": "えいが",
+      "kanji": null,
+      "romanji": "eiga",
+      "tags": [
+        "object"
+      ],
+      "module": "Hobby 1",
+      "lesson": 1
+    },
+    {
+      "id": 211,
+      "english": "watch",
+      "kana": "みます",
+      "kanji": null,
+      "romanji": "mimasu",
+      "tags": [
+        "verb"
+      ],
+      "module": "Hobby 1",
+      "lesson": 1
+    },
+    {
+      "id": 212,
+      "english": "listen",
+      "kana": "ききます",
+      "kanji": "聞きます",
+      "romanji": "kikimasu",
+      "tags": [
+        "verb"
+      ],
+      "module": "Hobby 1",
+      "lesson": 1
+    },
+    {
+      "id": 213,
+      "english": "music",
+      "kana": "おんがく",
+      "kanji": null,
+      "romanji": "ongaku",
+      "tags": [
+        "object"
+      ],
+      "module": "Hobby 1",
+      "lesson": 1
+    },
+    {
+      "id": 214,
+      "english": "letter",
+      "kana": "てがみ",
+      "kanji": null,
+      "romanji": "tegami",
+      "tags": [
+        "object"
+      ],
+      "module": "Hobby 1",
+      "lesson": 1
+    },
+    {
+      "id": 215,
+      "english": "write",
+      "kana": "かきます",
+      "kanji": "書きます",
+      "romanji": "kakimasu",
+      "tags": [
+        "verb"
+      ],
+      "module": "Hobby 1",
+      "lesson": 1
+    },
+    {
+      "id": 216,
+      "english": "Not much",
+      "kana": "あまり",
+      "kanji": null,
+      "romanji": "amari",
+      "tags": [
+        "amount"
+      ],
+      "module": "Hobby 1",
+      "lesson": 1
+    },
+    {
+      "id": 217,
+      "english": "song",
+      "kana": "うた",
+      "kanji": null,
+      "romanji": "uta",
+      "tags": [
+        "object"
+      ],
+      "module": "Hobby 1",
+      "lesson": 2
+    },
+    {
+      "id": 218,
+      "english": "Run",
+      "kana": "はしる",
+      "kanji": null,
+      "romanji": "hashiru",
+      "tags": [
+        "verb"
+      ],
+      "module": "Hobby 1",
+      "lesson": 2
+    },
+    {
+      "id": 219,
+      "english": "Walk",
+      "kana": "さんぽ",
+      "kanji": null,
+      "romanji": "sanpo",
+      "tags": [
+        "verb"
+      ],
+      "module": "Hobby 1",
+      "lesson": 2
+    },
+    {
+      "id": 220,
+      "english": "swim",
+      "kana": "およぎます",
+      "kanji": null,
+      "romanji": "oyogimasu",
+      "tags": [
+        "verb"
+      ],
+      "module": "Hobby 1",
+      "lesson": 2
+    },
+    {
+      "id": 221,
+      "english": "Play",
+      "kana": "あそびます",
+      "kanji": null,
+      "romanji": "asobimasu",
+      "tags": [
+        "verb"
+      ],
+      "module": "Hobby 1",
+      "lesson": 2
+    },
+    {
+      "id": 222,
+      "english": "sing",
+      "kana": "うたいます",
+      "kanji": null,
+      "romanji": "utaimasu",
+      "tags": [
+        "verb"
+      ],
+      "module": "Hobby 1",
+      "lesson": 2
+    },
+    {
+      "id": 223,
+      "english": "good work",
+      "kana": "おつかれさまでした",
+      "kanji": null,
+      "romanji": "otsukaresamadeshita",
+      "tags": [
+        "saying"
+      ],
+      "module": "Other",
+      "lesson": 1
+    },
+    {
+      "id": 224,
+      "english": "to draw",
+      "kana": "かきます",
+      "kanji": null,
+      "romanji": "kakimasu",
+      "tags": [
+        "verb"
+      ],
+      "module": "Hobby 1",
+      "lesson": 3
+    },
+    {
+      "id": 225,
+      "english": "to learn",
+      "kana": "ならいます",
+      "kanji": null,
+      "romanji": "naraimasu",
+      "tags": [
+        "verb"
+      ],
+      "module": "Hobby 1",
+      "lesson": 3
+    },
+    {
+      "id": 226,
+      "english": "to read",
+      "kana": "よみます",
+      "kanji": "読みます",
+      "romanji": "yomimasu",
+      "tags": [
+        "verb"
+      ],
+      "module": "Hobby 1",
+      "lesson": 3
+    },
+    {
+      "id": 227,
+      "english": "often",
+      "kana": "よく",
+      "kanji": null,
+      "romanji": "yoku",
+      "tags": [
+        "time"
+      ],
+      "module": "Hobby 1",
+      "lesson": 4
+    },
+    {
+      "id": 228,
+      "english": "sometimes",
+      "kana": "ときどき",
+      "kanji": null,
+      "romanji": "tokidoki",
+      "tags": [
+        "time"
+      ],
+      "module": "Hobby 1",
+      "lesson": 4
+    },
+    {
+      "id": 229,
+      "english": "to take",
+      "kana": "とります",
+      "kanji": null,
+      "romanji": "torimasu",
+      "tags": [
+        "time"
+      ],
+      "module": "Hobby 1",
+      "lesson": 4
+    },
+    {
+      "id": 230,
+      "english": "picture",
+      "kana": "しゃしん",
+      "kanji": null,
+      "romanji": "shashin",
+      "tags": [
+        "object"
+      ],
+      "module": "Hobby 1",
+      "lesson": 4
+    },
+    {
+      "id": 231,
+      "english": "always",
+      "kana": "いつも",
+      "kanji": null,
+      "romanji": "itsumo",
+      "tags": [
+        "time"
+      ],
+      "module": "Hobby 1",
+      "lesson": 4
+    },
+    {
+      "id": 232,
+      "english": "travel",
+      "kana": "りょこうします",
+      "kanji": null,
+      "romanji": "ryokoushimasu",
+      "tags": [
+        "verb_noun"
+      ],
+      "module": "Hobby 1",
+      "lesson": 4
+    },
+    {
+      "id": 233,
+      "english": "it is",
+      "kana": "です",
+      "kanji": null,
+      "romanji": "desu",
+      "tags": [
+        "sentence"
+      ],
+      "module": "Other",
+      "lesson": 1
+    },
+    {
+      "id": 234,
+      "english": "following along",
+      "kana": "そうだね",
+      "kanji": null,
+      "romanji": null,
+      "tags": [
+        "responses"
+      ],
+      "module": "Other",
+      "lesson": 1
+    },
+    {
+      "id": 235,
+      "english": "oh yeah",
+      "kana": "そうですね",
+      "kanji": null,
+      "romanji": null,
+      "tags": [
+        "responses"
+      ],
+      "module": "Other",
+      "lesson": 1
+    },
+    {
+      "id": 236,
+      "english": "I am following along",
+      "kana": "なるほど",
+      "kanji": null,
+      "romanji": null,
+      "tags": [
+        "responses"
+      ],
+      "module": "Other",
+      "lesson": 1
+    },
+    {
+      "id": 237,
+      "english": "I understand",
+      "kana": "わかった",
+      "kanji": null,
+      "romanji": null,
+      "tags": [
+        "responses"
+      ],
+      "module": "Other",
+      "lesson": 1
+    },
+    {
+      "id": 238,
+      "english": "I do not understand",
+      "kana": "わかりません",
+      "kanji": null,
+      "romanji": null,
+      "tags": [
+        "responses"
+      ],
+      "module": "Other",
+      "lesson": 1
+    },
+    {
+      "id": 239,
+      "english": "hmm",
+      "kana": "あの",
+      "kanji": null,
+      "romanji": null,
+      "tags": [
+        "responses"
+      ],
+      "module": "Other",
+      "lesson": 1
+    },
+    {
+      "id": 240,
+      "english": "umm",
+      "kana": "えっと",
+      "kanji": null,
+      "romanji": null,
+      "tags": [
+        "responses"
+      ],
+      "module": "Other",
+      "lesson": 1
+    },
+    {
+      "id": 241,
+      "english": "what is it",
+      "kana": "なんだっけ",
+      "kanji": null,
+      "romanji": null,
+      "tags": [
+        "responses"
+      ],
+      "module": "Other",
+      "lesson": 1
+    },
+    {
+      "id": 242,
+      "english": "again please",
+      "kana": "もおいちどおねがいします",
+      "kanji": null,
+      "romanji": null,
+      "tags": [
+        "responses"
+      ],
+      "module": "Other",
+      "lesson": 1
+    },
+    {
+      "id": 243,
+      "english": "but",
+      "kana": "でも",
+      "kanji": null,
+      "romanji": null,
+      "tags": [
+        "responses"
+      ],
+      "module": "Other",
+      "lesson": 1
+    }
+  ],
+  "totalWords": 243
+}

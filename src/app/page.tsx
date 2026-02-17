@@ -3,15 +3,21 @@
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { getKanaProgress } from '@/lib/srs'
+import { getOverallVocabProgress } from '@/lib/vocabSrs'
+import { getOverallSentenceProgress } from '@/lib/sentenceSrs'
 
 export default function Home() {
   const [hiraganaProgress, setHiraganaProgress] = useState(0)
   const [katakanaProgress, setKatakanaProgress] = useState(0)
+  const [vocabProgress, setVocabProgress] = useState(0)
+  const [sentenceProgress, setSentenceProgress] = useState(0)
 
   useEffect(() => {
     const progress = getKanaProgress()
     setHiraganaProgress(progress.hiragana)
     setKatakanaProgress(progress.katakana)
+    setVocabProgress(getOverallVocabProgress())
+    setSentenceProgress(getOverallSentenceProgress())
   }, [])
 
   return (
@@ -25,13 +31,13 @@ export default function Home() {
           Master Japanese with Spaced Repetition
         </p>
         <p className="text-lg text-gray-500 dark:text-gray-400 max-w-2xl mx-auto">
-          Learn hiragana, katakana, and vocabulary through scientifically-proven 
+          Learn hiragana, katakana, vocabulary, and sentence patterns through scientifically-proven 
           spaced repetition. No signup required — start learning instantly.
         </p>
       </div>
 
       {/* Progress Overview */}
-      <div className="grid md:grid-cols-2 gap-6 mb-12">
+      <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
         <div className="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border border-gray-200 dark:border-gray-700">
           <h3 className="text-xl font-semibold mb-3 flex items-center gap-2">
             <span className="japanese text-3xl">あ</span>
@@ -53,7 +59,7 @@ export default function Home() {
             href="/kana/hiragana"
             className="block w-full text-center bg-cherry-pink hover:bg-pink-600 text-white font-semibold py-3 rounded-lg transition-colors"
           >
-            Practice Hiragana
+            Practice
           </Link>
         </div>
 
@@ -78,7 +84,57 @@ export default function Home() {
             href="/kana/katakana"
             className="block w-full text-center bg-zen-blue hover:bg-blue-600 text-white font-semibold py-3 rounded-lg transition-colors"
           >
-            Practice Katakana
+            Practice
+          </Link>
+        </div>
+
+        <div className="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border border-gray-200 dark:border-gray-700">
+          <h3 className="text-xl font-semibold mb-3 flex items-center gap-2">
+            <span className="japanese text-3xl">言</span>
+            Vocabulary
+          </h3>
+          <div className="mb-4">
+            <div className="flex justify-between text-sm mb-2">
+              <span>Progress</span>
+              <span className="font-semibold">{vocabProgress}%</span>
+            </div>
+            <div className="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-3">
+              <div 
+                className="bg-gradient-to-r from-cherry-pink to-zen-blue h-3 rounded-full transition-all duration-500"
+                style={{ width: `${vocabProgress}%` }}
+              />
+            </div>
+          </div>
+          <Link 
+            href="/vocabulary"
+            className="block w-full text-center bg-gradient-to-r from-cherry-pink to-zen-blue hover:from-pink-600 hover:to-blue-600 text-white font-semibold py-3 rounded-lg transition-colors"
+          >
+            Practice
+          </Link>
+        </div>
+
+        <div className="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg border border-gray-200 dark:border-gray-700">
+          <h3 className="text-xl font-semibold mb-3 flex items-center gap-2">
+            <span className="japanese text-3xl">文</span>
+            Sentences
+          </h3>
+          <div className="mb-4">
+            <div className="flex justify-between text-sm mb-2">
+              <span>Progress</span>
+              <span className="font-semibold">{sentenceProgress}%</span>
+            </div>
+            <div className="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-3">
+              <div 
+                className="bg-gradient-to-r from-zen-blue to-purple-500 h-3 rounded-full transition-all duration-500"
+                style={{ width: `${sentenceProgress}%` }}
+              />
+            </div>
+          </div>
+          <Link 
+            href="/sentences"
+            className="block w-full text-center bg-zen-blue hover:bg-blue-600 text-white font-semibold py-3 rounded-lg transition-colors"
+          >
+            Practice
           </Link>
         </div>
       </div>
